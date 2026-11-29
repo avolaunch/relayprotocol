@@ -8,7 +8,8 @@
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "npm run build && wrangler deploy",
+    "deploy:dev": "npm run build && wrangler preview --config wrangler.preview.jsonc --worker-name relay-protocol --name dev --ignore-base-config"
   },
   "dependencies": {
     "astro": "^4.15.0"

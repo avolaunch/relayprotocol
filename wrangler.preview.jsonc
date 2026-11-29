@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "relay-protocol",
+  "account_id": "1922bdd3ecebebe18c598b61af4a32e0",
+  "compatibility_date": "2026-09-17",
+  "assets": {"directory": "./dist"},
+  "previews": {"vars": {"APP_ENV": "dev"}}
+}
