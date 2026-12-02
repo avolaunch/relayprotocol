@@ -555,7 +555,7 @@ Completion invariant; data download; migration evidence.
 Section 84, Invariant 7: “Only one provider may accept canonical writes after cutover unless an explicit multi-provider protocol is used.”
 
 **Requirement**  
-Only one Provider MAY accept canonical writes after cutover unless an explicit multi-provider protocol is used.
+After cutover, an implementation MUST NOT permit more than one Provider to accept canonical writes unless an explicit multi-provider protocol is used.
 
 **Classification**  
 Qualified authority invariant; canonical writes; explicit multi-provider protocol.
