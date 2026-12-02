@@ -453,7 +453,7 @@ Blocks and Mutes Do Not Delete or Suspend Identities
 
 ### Statement
 
-Neither a block nor a mute **MUST** be interpreted as protocol-level deletion or suspension of the affected identity.
+A block or mute **MUST NOT** be interpreted as protocol-level deletion or suspension of the affected identity.
 
 ### Rationale
 
