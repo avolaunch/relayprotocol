@@ -410,7 +410,7 @@ Provisional recovery model; verified export; emergency restoration.
 Section 88 provisionally assumes that loss of unreplicated recent commits must be disclosed.
 
 **Requirement**  
-Relay v0.1 provisionally assumes that loss of unreplicated recent commits is disclosed.
+**Provisional — Relay v0.1:** loss of unreplicated recent commits MUST be disclosed.
 
 **Classification**  
 Provisional disclosure requirement; recent commits; incomplete recovery.
