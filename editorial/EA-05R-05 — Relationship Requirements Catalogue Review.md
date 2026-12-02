@@ -6,7 +6,7 @@
 
 **Review Target:** EA-05-05 Parts 1–27
 
-**Status:** Review Complete — Remediation Required
+**Status:** Complete
 
 ---
 
@@ -52,7 +52,7 @@ The authoritative design source remains `design-notes/05-relationship-model.md`.
 | Open-question preservation | Pass | REM-05-636 through REM-05-645 remain unresolved and generate no REL-REL identifiers |
 | Provisional-status preservation | Pass | REL-REL-416 through REL-REL-431 remain visibly marked PROVISIONAL v0.1 |
 | Model-boundary treatment | Pass | REM-05-673 generates no Relationship requirement |
-| Statement keyword formatting | Remediation required | REL-REL-400 and REL-REL-409 do not bold the complete declared negative keyword |
+| Statement keyword formatting | Pass after remediation | REL-REL-400 and REL-REL-409 now use and bold their complete declared negative keywords |
 
 ---
 
@@ -80,6 +80,10 @@ The statements preserve the intended negative semantics in ordinary English, but
 - Preserve the affected actors, qualifications, source strength, rationale, traceability and identifiers.
 - Make no unrelated changes to Parts 24 or 25.
 
+### Resolution
+
+**Resolved.** REL-REL-400 now uses the explicit operative keyword **MUST NOT**, and REL-REL-409 now uses the explicit operative keyword **SHOULD NOT**. The remediation changed no identifier, source reference, rationale, scope, qualification or normative strength.
+
 ---
 
 # 5. Non-defect review notes
@@ -105,31 +109,46 @@ The verified special-status boundaries remain intact:
 
 # 6. Review verdict
 
-EA-05-05 is complete in source coverage, REM accounting and identifier continuity. One low-severity formatting finding requires targeted remediation before canonical assembly.
+EA-05-05 passes the completed subsystem-level editorial review.
 
-Following remediation and focused verification:
+Focused verification confirms:
 
-1. EA-05R-05 may be marked complete;
-2. the Section 58 questions may remain explicitly unresolved under a founder carry-forward disposition;
-3. the Section 59 requirements may remain explicitly provisional under that disposition; and
-4. the reviewed parts may be assembled into the canonical Relationship Requirements Catalogue v1.0.
+- REL-REL-001 through REL-REL-432 remain continuous and unique;
+- all operative normative keywords now follow the established statement formatting;
+- REM-05-001 through REM-05-673 remain completely accounted for;
+- Section 57 remains recommendation-level;
+- Section 58 remains non-normative and unresolved;
+- Section 59 remains visibly PROVISIONAL v0.1; and
+- REM-05-673 remains a non-normative model-boundary note.
+
+EA-05R-05 is complete.
+
+## Founder disposition
+
+The founder approved the following carry-forward treatment:
+
+- REM-05-636 through REM-05-645 remain explicit non-normative open design questions for later resolution;
+- REL-REL-416 through REL-REL-431 remain **PROVISIONAL v0.1** requirements; and
+- neither group prevents assembly of the reviewed catalogue as canonical v1.0, provided both statuses remain explicit.
+
+The canonical catalogue must not present the Section 58 questions as resolved or remove the provisional marker from any Section 59 requirement without a later documented decision.
 
 ---
 
 # 7. Remediation verification checklist
 
-- [ ] REL-REL-400 uses the explicit operative keyword **MUST NOT**.
-- [ ] REL-REL-409 uses the explicit operative keyword **SHOULD NOT**.
-- [ ] No affected statement changes source strength or scope.
-- [ ] REL-REL-001 through REL-REL-432 remain continuous and unique.
-- [ ] REM-05-001 through REM-05-673 remain completely accounted for.
-- [ ] Section 57 remains recommendation-level.
-- [ ] Section 58 remains non-normative and unresolved.
-- [ ] Section 59 remains PROVISIONAL v0.1.
-- [ ] REM-05-673 remains non-normative.
+- [x] REL-REL-400 uses the explicit operative keyword **MUST NOT**.
+- [x] REL-REL-409 uses the explicit operative keyword **SHOULD NOT**.
+- [x] No affected statement changes source strength or scope.
+- [x] REL-REL-001 through REL-REL-432 remain continuous and unique.
+- [x] REM-05-001 through REM-05-673 remain completely accounted for.
+- [x] Section 57 remains recommendation-level.
+- [x] Section 58 remains non-normative and unresolved.
+- [x] Section 59 remains PROVISIONAL v0.1.
+- [x] REM-05-673 remains non-normative.
 
 ---
 
 # Document status
 
-**Review Complete — Remediation Required**
+**Complete**
