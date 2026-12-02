@@ -186,7 +186,17 @@ Verification confirms:
 - Section 69 remains visibly provisional; and
 - Section 70 preserves temporary authority, limited authority and non-ownership.
 
-EA-05R-04 is complete. Canonical assembly is gated by founder disposition of the Section 68 open questions and Section 69 provisional decisions.
+EA-05R-04 is complete.
+
+## Founder disposition
+
+The founder approved the following carry-forward treatment:
+
+- REM-04-793 through REM-04-804 remain explicit non-normative open design questions for later resolution;
+- REL-APP-309 through REL-APP-325 remain **PROVISIONAL v0.1** requirements; and
+- neither group prevents assembly of the reviewed catalogue as canonical v1.0, provided both statuses remain explicit.
+
+The canonical catalogue must not present the Section 68 questions as resolved or remove the provisional marker from any Section 69 requirement without a later documented decision.
 
 ---
 
