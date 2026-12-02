@@ -308,7 +308,7 @@ Application Non-Ownership of Cross-Application Collaboration
 
 ### Statement
 
-In the basic compliance scenario, neither participating application **SHOULD** acquire canonical ownership of the collaboration merely by facilitating proposal or acceptance.
+In the basic compliance scenario, participating applications **SHOULD NOT** acquire canonical ownership of the collaboration merely by facilitating proposal or acceptance.
 
 ### Rationale
 
