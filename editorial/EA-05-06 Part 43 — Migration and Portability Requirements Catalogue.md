@@ -191,7 +191,7 @@ Provider Must Remain Technically Replaceable
 
 **Level:** Constitutional
 
-**Normative Keyword:** **MUST**
+**Normative Keyword:** **MAY / MUST**
 
 ### Statement
 
