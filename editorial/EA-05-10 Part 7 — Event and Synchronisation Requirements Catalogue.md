@@ -75,7 +75,7 @@ Provider signature does not prove canonical Record existence
 
 ### Statement
 
-A valid Provider signature ****MUST** NOT** be treated as automatically proving that the referenced canonical Record exists.
+A valid Provider signature **MUST NOT** be treated as automatically proving that the referenced canonical Record exists.
 
 ### Rationale
 
@@ -175,7 +175,7 @@ Duplicate Event canonical-action protection
 
 ### Statement
 
-A duplicate Event ****SHOULD** NOT** cause duplicate canonical actions.
+A duplicate Event **SHOULD NOT** cause duplicate canonical actions.
 
 ### Rationale
 
@@ -428,7 +428,7 @@ Transport acknowledgement completion boundary
 
 ### Statement
 
-A positive transport Acknowledgement ****MUST** NOT** be treated as necessarily proving that the Application completed every downstream action.
+A positive transport Acknowledgement **MUST NOT** be treated as necessarily proving that the Application completed every downstream action.
 
 ### Rationale
 
