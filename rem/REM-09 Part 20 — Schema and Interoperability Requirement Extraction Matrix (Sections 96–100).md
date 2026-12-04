@@ -200,42 +200,280 @@ Core stability; feature expansion; governance priority.
 
 ---
 
-## REM-09-347 — Required v0.1 Schema operations
+## REM-09-347 — Required operation: Resolve Schema Identifier
 
 **Source**  
-Section 100 states that a compliant implementation must support twenty-one named operations.
+Section 100 lists `Resolve Schema Identifier` among the operations that a compliant implementation must support.
 
 **Requirement**  
-A compliant Relay v0.1 implementation MUST support operations equivalent to:
-
-1. resolving a Schema Identifier;
-2. retrieving a Schema definition;
-3. verifying Schema integrity;
-4. verifying a Schema Publisher;
-5. validating Record structure;
-6. validating Schema constraints;
-7. preserving an unknown Schema;
-8. preserving unknown extensions;
-9. listing supported Schemas;
-10. declaring a support level;
-11. publishing an Application Schema;
-12. publishing a Schema revision;
-13. publishing a major Schema version;
-14. marking a Schema deprecated;
-15. reading a compatibility declaration;
-16. translating a Record through an explicit Translation Profile;
-17. recording translation provenance;
-18. exporting Schema references;
-19. importing Schema references;
-20. detecting conflicting Schema definitions; and
-21. running Schema conformance fixtures.
+A compliant Relay v0.1 implementation MUST support an operation equivalent to resolving a Schema Identifier.
 
 **Classification**  
-v0.1 operations; compliant implementation; mandatory capability set.
+v0.1 required operation; compliant implementation; Schema resolution.
 
 ---
 
-## REM-09-348 — First-reference shared Registry limitation permitted
+## REM-09-348 — Required operation: Retrieve Schema definition
+
+**Source**  
+Section 100 lists `Retrieve Schema definition` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to retrieving a Schema definition.
+
+**Classification**  
+v0.1 required operation; compliant implementation; Schema retrieval.
+
+---
+
+## REM-09-349 — Required operation: Verify Schema integrity
+
+**Source**  
+Section 100 lists `Verify Schema integrity` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to verifying Schema integrity.
+
+**Classification**  
+v0.1 required operation; compliant implementation; integrity verification.
+
+---
+
+## REM-09-350 — Required operation: Verify Schema Publisher
+
+**Source**  
+Section 100 lists `Verify Schema Publisher` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to verifying a Schema Publisher.
+
+**Classification**  
+v0.1 required operation; compliant implementation; Publisher verification.
+
+---
+
+## REM-09-351 — Required operation: Validate Record structure
+
+**Source**  
+Section 100 lists `Validate Record structure` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to validating Record structure.
+
+**Classification**  
+v0.1 required operation; compliant implementation; structure validation.
+
+---
+
+## REM-09-352 — Required operation: Validate Schema constraints
+
+**Source**  
+Section 100 lists `Validate Schema constraints` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to validating Schema constraints.
+
+**Classification**  
+v0.1 required operation; compliant implementation; constraint validation.
+
+---
+
+## REM-09-353 — Required operation: Preserve unknown Schema
+
+**Source**  
+Section 100 lists `Preserve unknown Schema` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to preserving an unknown Schema.
+
+**Classification**  
+v0.1 required operation; compliant implementation; unknown Schema preservation.
+
+---
+
+## REM-09-354 — Required operation: Preserve unknown extensions
+
+**Source**  
+Section 100 lists `Preserve unknown extensions` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to preserving unknown extensions.
+
+**Classification**  
+v0.1 required operation; compliant implementation; unknown extension preservation.
+
+---
+
+## REM-09-355 — Required operation: List supported Schemas
+
+**Source**  
+Section 100 lists `List supported Schemas` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to listing supported Schemas.
+
+**Classification**  
+v0.1 required operation; compliant implementation; support discovery.
+
+---
+
+## REM-09-356 — Required operation: Declare support level
+
+**Source**  
+Section 100 lists `Declare support level` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to declaring a support level.
+
+**Classification**  
+v0.1 required operation; compliant implementation; support declaration.
+
+---
+
+## REM-09-357 — Required operation: Publish Application Schema
+
+**Source**  
+Section 100 lists `Publish Application Schema` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to publishing an Application Schema.
+
+**Classification**  
+v0.1 required operation; compliant implementation; Application Schema publication.
+
+---
+
+## REM-09-358 — Required operation: Publish Schema revision
+
+**Source**  
+Section 100 lists `Publish Schema revision` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to publishing a Schema revision.
+
+**Classification**  
+v0.1 required operation; compliant implementation; revision publication.
+
+---
+
+## REM-09-359 — Required operation: Publish major Schema version
+
+**Source**  
+Section 100 lists `Publish major Schema version` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to publishing a major Schema version.
+
+**Classification**  
+v0.1 required operation; compliant implementation; major-version publication.
+
+---
+
+## REM-09-360 — Required operation: Mark Schema deprecated
+
+**Source**  
+Section 100 lists `Mark Schema deprecated` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to marking a Schema deprecated.
+
+**Classification**  
+v0.1 required operation; compliant implementation; deprecation.
+
+---
+
+## REM-09-361 — Required operation: Read compatibility declaration
+
+**Source**  
+Section 100 lists `Read compatibility declaration` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to reading a compatibility declaration.
+
+**Classification**  
+v0.1 required operation; compliant implementation; compatibility declaration.
+
+---
+
+## REM-09-362 — Required operation: Translate Record through explicit profile
+
+**Source**  
+Section 100 lists `Translate Record through explicit profile` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to translating a Record through an explicit Translation Profile.
+
+**Classification**  
+v0.1 required operation; compliant implementation; explicit translation.
+
+---
+
+## REM-09-363 — Required operation: Record translation provenance
+
+**Source**  
+Section 100 lists `Record translation provenance` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to recording translation provenance.
+
+**Classification**  
+v0.1 required operation; compliant implementation; translation provenance.
+
+---
+
+## REM-09-364 — Required operation: Export Schema references
+
+**Source**  
+Section 100 lists `Export Schema references` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to exporting Schema references.
+
+**Classification**  
+v0.1 required operation; compliant implementation; Schema-reference export.
+
+---
+
+## REM-09-365 — Required operation: Import Schema references
+
+**Source**  
+Section 100 lists `Import Schema references` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to importing Schema references.
+
+**Classification**  
+v0.1 required operation; compliant implementation; Schema-reference import.
+
+---
+
+## REM-09-366 — Required operation: Detect conflicting Schema definitions
+
+**Source**  
+Section 100 lists `Detect conflicting Schema definitions` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to detecting conflicting Schema definitions.
+
+**Classification**  
+v0.1 required operation; compliant implementation; conflict detection.
+
+---
+
+## REM-09-367 — Required operation: Run Schema conformance fixtures
+
+**Source**  
+Section 100 lists `Run Schema conformance fixtures` among the operations that a compliant implementation must support.
+
+**Requirement**  
+A compliant Relay v0.1 implementation MUST support an operation equivalent to running Schema conformance fixtures.
+
+**Classification**  
+v0.1 required operation; compliant implementation; conformance fixtures.
+
+---
+
+## REM-09-368 — First-reference shared Registry limitation permitted
 
 **Source**  
 Section 100: “A shared automated schema registry may be limited in the first reference implementation.”
@@ -258,13 +496,13 @@ Reference implementation; Schema Registry; deferral permission.
 ## Numbering verification
 
 - Previous endpoint: `REM-09-332`.
-- Current range: `REM-09-333` through `REM-09-348`.
-- Sixteen identifiers are continuous, unique and source ordered.
+- Current range: `REM-09-333` through `REM-09-368`.
+- Thirty-six identifiers are continuous, unique and source ordered.
 
 ## Traceability verification
 
 - Every entry contains **Source**, **Requirement** and **Classification**.
-- All fork conditions, amendment considerations and twenty-one required operations remain represented.
+- All fork conditions and amendment considerations remain represented, and all twenty-one required operations are individually traceable.
 - Existing Records retain their original Schema Identifier after a fork.
 
 ## Normative-language verification
