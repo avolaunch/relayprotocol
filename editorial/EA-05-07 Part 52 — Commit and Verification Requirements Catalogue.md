@@ -125,7 +125,16 @@ Integrity and continuity evidence cannot by itself prevent service refusal, loss
 
 # 4. Non-Normative Material Accounting
 
-`REM-07-504` through `REM-07-509` remain non-normative residual-risk statements: a Provider may refuse service, delay writes, censor Records under policy, lose unreplicated data, retain unauthorised copies or misrepresent legal compliance despite cryptographic verification. These statements do not grant protocol permission for misconduct.
+The following remain non-normative residual-risk statements rather than protocol permissions:
+
+- `REM-07-504`: a Provider may refuse service;
+- `REM-07-505`: a Provider may delay writes;
+- `REM-07-506`: a Provider may censor Records under its policy;
+- `REM-07-507`: a Provider may lose unreplicated data;
+- `REM-07-508`: a Provider may retain unauthorised copies; and
+- `REM-07-509`: a Provider may misrepresent legal compliance.
+
+These statements do not grant protocol permission for misconduct.
 
 ---
 
