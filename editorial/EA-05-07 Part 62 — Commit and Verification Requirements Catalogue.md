@@ -290,7 +290,7 @@ Provider Attestation Does Not Replace Identity Authority
 
 **Level:** Constitutional
 
-**Normative Keyword:** **MAY**, **MUST NOT**
+**Normative Keyword:** **MAY / MUST NOT**
 
 ### Statement
 
@@ -482,7 +482,7 @@ Unknown Schema Preserves Integrity Evidence
 
 **Level:** Constitutional
 
-**Normative Keyword:** **MAY**, **MUST NOT**
+**Normative Keyword:** **MAY / MUST NOT**
 
 ### Statement
 
