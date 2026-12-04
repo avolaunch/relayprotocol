@@ -69,7 +69,7 @@ No universal external-copy destruction guarantee
 
 ### Statement
 
-Relay ****MUST** NOT** claim to guarantee that every external party destroys every copy of a deleted Record.
+Relay **MUST NOT** claim to guarantee that every external party destroys every copy of a deleted Record.
 
 ### Rationale
 
@@ -235,7 +235,7 @@ Revocation Event does not replace enforcement
 
 ### Statement
 
-A Permission-revocation Event ****MUST** NOT** be treated as replacing canonical revocation enforcement.
+A Permission-revocation Event **MUST NOT** be treated as replacing canonical revocation enforcement.
 
 ### Rationale
 
@@ -371,7 +371,7 @@ No unsolicited historical replay
 
 ### Statement
 
-The destination Provider ****MUST** NOT** replay the entire Repository history as new activity unless the subscriber explicitly requests historical Backfill.
+The destination Provider **MUST NOT** replay the entire Repository history as new activity unless the subscriber explicitly requests historical Backfill.
 
 ### Rationale
 
