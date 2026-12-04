@@ -599,7 +599,7 @@ Discovery prominence cannot create identity authority.
 ## REL-RES-235
 
 ### Title
-Read-Only Mirror Is Not Canonical Writer
+Read-Only Mirror Canonical-Writer Invariant
 
 **Level:** Constitutional  
 **Normative Keyword:** **MUST NOT**
@@ -768,11 +768,11 @@ Terminated Identifier Non-Reassignment Invariant
 
 ### Statement
 
-A terminated Relay Identifier **MUST NEVER** be reassigned.
+A terminated Relay Identifier **MUST NEVER** be assigned to another identity.
 
 ### Rationale
 
-The invariant restates the absolute permanence rule for terminated identifiers.
+The invariant restates the absolute non-reassignment rule for terminated identifiers.
 
 ### Source
 - REM-08-490
