@@ -233,7 +233,7 @@ No full resynchronisation after dropped connection
 
 ### Statement
 
-A dropped persistent-stream connection ****MUST** NOT** require full Repository resynchronisation.
+A dropped persistent-stream connection **MUST NOT** require full Repository resynchronisation.
 
 ### Rationale
 
