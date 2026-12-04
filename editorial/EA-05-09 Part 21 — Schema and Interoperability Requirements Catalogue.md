@@ -60,7 +60,7 @@ Schema definition is separate from ownership of user Records.
 
 ### Title
 
-Published Schema Immutability
+Published Schema Non-Rewrite Invariant
 
 **Level:** Constitutional
 
@@ -68,7 +68,7 @@ Published Schema Immutability
 
 ### Statement
 
-A published Schema version **MUST NOT** be silently rewritten.
+A published Schema version **MUST NOT** undergo silent rewriting.
 
 ### Rationale
 
@@ -150,7 +150,7 @@ Provider comprehension is not a precondition for portability.
 
 ### Title
 
-Unknown Record Rewrite Prohibition
+Ununderstood Record Non-Rewrite Invariant
 
 **Level:** Constitutional
 
@@ -419,7 +419,7 @@ Structural validity does not establish trust, safety or truth.
 
 ### Title
 
-Minimal Core Schema Scope
+Broad-Interoperability Core-Scope Invariant
 
 **Level:** Constitutional
 
@@ -486,6 +486,7 @@ Every identifier in `REM-09-369–383` appears exactly once in a Source field. A
 - Coverage: Section 101; `REM-09-369–383`.
 - Numbering: `REL-SCH-283–297`, continuous after `REL-SCH-282`.
 - All fifteen source invariants retain mandatory or prohibitive force.
+- Invariant titles and statements remain uniquely auditable without weakening source-authored repetition.
 - Historical validity, unknown-Schema preservation and unknown-Record non-rewrite remain distinct.
 - Translation preserves provenance and discloses information loss.
 - Schema validity remains separate from safety and factual truth.
