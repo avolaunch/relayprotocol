@@ -168,7 +168,7 @@ Encryption preserves duplicate and order detection
 
 ### Statement
 
-Event encryption ****MUST** NOT** prevent the authorised receiver from detecting duplicate Events or Event Stream order.
+Event encryption **MUST NOT** prevent the authorised receiver from detecting duplicate Events or Event Stream order.
 
 ### Rationale
 
@@ -230,7 +230,7 @@ Public-stream disclosure exclusions
 
 ### Statement
 
-A public Event Stream ****SHOULD** NOT** expose:
+A public Event Stream **SHOULD NOT** expose:
 
 1. the existence of private Records;
 2. private Relationship changes;
