@@ -326,7 +326,8 @@ The explicit v0.1 permission preserves the source's scope deferral.
 # 4. Non-Normative Material Accounting
 
 - `REM-09-312`: accessibility fields remain examples.
-- `REM-09-315–316`: credential revocation and post deletion remain lifecycle examples.
+- `REM-09-315`: credential revocation remains a lifecycle example.
+- `REM-09-316`: post deletion and restoration remain a lifecycle example.
 - `REM-09-320`: Record-transfer cases remain examples.
 
 No accessibility vocabulary, deletion policy, historical-retention policy or transfer-class vocabulary is standardised.
@@ -335,7 +336,7 @@ No accessibility vocabulary, deletion policy, historical-retention policy or tra
 
 # 5. Consolidation and Traceability Record
 
-Every normative identifier in `REM-09-309–322` appears in a Source field. The four examples remain explicitly non-normative. All five localisation, deletion and history properties remain present with their source qualifications.
+Every normative identifier in `REM-09-309–322` appears in a Source field. The four examples remain explicitly non-normative and individually traceable. All five localisation, deletion and history properties remain present with their source qualifications.
 
 ---
 
