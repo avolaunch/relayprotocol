@@ -26,7 +26,7 @@ This part covers source Section 89 and verified REM-07 requirement `REM-07-656`.
 
 ---
 
-## REL-COM-335
+## REL-COM-339
 
 ### Title
 
@@ -68,7 +68,7 @@ No additional non-normative example is introduced. The principle does not prescr
 # 5. Editorial QA
 
 - Covered source: Section 89; `REM-07-656`.
-- Previous endpoint: `REL-COM-334`; current range and endpoint: `REL-COM-335`.
+- Previous endpoint: `REL-COM-338`; current range and endpoint: `REL-COM-339`.
 - The sole REM entry is represented.
 - Provider and independent-tool verification paths remain alternatives.
 - Independence remains qualified as not depending solely on the active Provider's claims.
