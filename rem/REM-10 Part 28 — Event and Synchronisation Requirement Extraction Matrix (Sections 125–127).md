@@ -180,7 +180,7 @@ Open design question; Event and Synchronisation Model; unresolved decision.
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that canonical Repository changes generate structured Events.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that canonical Repository changes generate structured Events.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -193,7 +193,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that Events reference canonical Commits or objects.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that Events reference canonical Commits or objects.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -206,7 +206,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that Event Identifiers remain stable across retries.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that Event Identifiers remain stable across retries.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -219,7 +219,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** at-least-once Event delivery.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes at-least-once Event delivery.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -232,7 +232,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that receivers process Events idempotently.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that receivers process Events idempotently.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -245,7 +245,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that Providers support a cursor-based pull interface.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that Providers support a cursor-based pull interface.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -258,7 +258,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that Providers MAY additionally support signed webhooks.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that Providers MAY additionally support signed webhooks.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -271,7 +271,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that Subscriptions are limited by Permission Grants.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that Subscriptions are limited by Permission Grants.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -284,7 +284,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that protected Subscriptions terminate after revocation.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that protected Subscriptions terminate after revocation.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -297,7 +297,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that Event Gaps are detectable.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that Event Gaps are detectable.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -310,7 +310,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that canonical Commit Synchronisation repairs missing Event history.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that canonical Commit Synchronisation repairs missing Event history.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -323,7 +323,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that one Event Stream has one ordered Event Cursor domain.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that one Event Stream has one ordered Event Cursor domain.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -336,7 +336,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that cross-Repository Events have no universal total order.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that cross-Repository Events have no universal total order.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -349,7 +349,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that security-critical Events receive durable treatment.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that security-critical Events receive durable treatment.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -362,7 +362,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that public and private Event Streams remain separate.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that public and private Event Streams remain separate.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -375,7 +375,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that migration establishes an explicit source and destination Event Stream boundary.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that migration establishes an explicit source and destination Event Stream boundary.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -388,7 +388,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that Repository Head remains the primary Synchronisation anchor.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that Repository Head remains the primary Synchronisation anchor.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -401,7 +401,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that full public Firehose aggregation is optional.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that full public Firehose aggregation is optional.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
@@ -414,7 +414,7 @@ Provisional v0.1 decision; Event and Synchronisation Model; not settled permanen
 Section 126 provisionally assumes this Relay v0.1 behaviour.
 
 **Requirement**  
-**Provisional v0.1 Decision:** that encrypted private Event payloads MAY be deferred beyond the first reference implementation.
+**Provisional v0.1 Decision:** Relay v0.1 provisionally assumes that encrypted private Event payloads MAY be deferred beyond the first reference implementation.
 
 **Classification**  
 Provisional v0.1 decision; Event and Synchronisation Model; not settled permanent design.
