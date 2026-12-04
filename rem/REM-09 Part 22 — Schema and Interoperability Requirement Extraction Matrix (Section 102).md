@@ -6,7 +6,7 @@
 
 This document extracts the compliance scenario from Section 102 of `design-notes/09-schema-and-interoperability-model.md`.
 
-The authoritative design source remains the sole normative source. This part continues the REM-09 sequence from `REM-09-363`.
+The authoritative design source remains the sole normative source. This part continues the REM-09 sequence from `REM-09-383`.
 
 ---
 
@@ -14,11 +14,11 @@ The authoritative design source remains the sole normative source. This part con
 
 This part covers the complete Section 102 compliance scenario: core and external Schema creation, Application replacement, Provider migration, Schema update, lossless migration and Schema Publisher disappearance.
 
-Requirement identifiers continue at `REM-09-364`.
+Requirement identifiers continue at `REM-09-384`.
 
 ---
 
-## REM-09-364 — Basic implementation passes compliance scenario
+## REM-09-384 — Basic implementation passes compliance scenario
 
 **Source**  
 Section 102: “A basic Schema and Interoperability implementation should pass the following test.”
@@ -31,7 +31,7 @@ Compliance scenario; basic implementation; recommendation.
 
 ---
 
-## REM-09-365 — Scenario actors and identifiers are non-normative fixtures
+## REM-09-385 — Scenario actors and identifiers are non-normative fixtures
 
 **Source**  
 Section 102 uses Applications A–C, Providers A–B and example core and external Schema Identifiers.
@@ -44,7 +44,7 @@ Non-normative; compliance fixture; illustrative values.
 
 ---
 
-## REM-09-366 — Core Record creation
+## REM-09-386 — Core Record creation
 
 **Source**  
 Section 102 states that Application A creates a Record using the core post Schema.
@@ -57,7 +57,7 @@ Compliance scenario; core Record creation; Application.
 
 ---
 
-## REM-09-367 — Verified core-Schema validation
+## REM-09-387 — Verified core-Schema validation
 
 **Source**  
 Section 102 states that Provider A validates the core Record against the verified Schema definition.
@@ -70,7 +70,7 @@ Compliance scenario; Provider validation; verified Schema.
 
 ---
 
-## REM-09-368 — External-Schema Record creation
+## REM-09-388 — External-Schema Record creation
 
 **Source**  
 Section 102 states that Application B creates a Record using an external design Schema.
@@ -83,7 +83,7 @@ Compliance scenario; external Schema; Record creation.
 
 ---
 
-## REM-09-369 — Preserve uninterpreted external Record
+## REM-09-389 — Preserve uninterpreted external Record
 
 **Source**  
 Section 102 states that Provider A does not fully understand the design format but preserves the Record, extensions and Blobs.
@@ -96,7 +96,7 @@ Compliance scenario; opaque preservation; external Schema.
 
 ---
 
-## REM-09-370 — Replacement Application support distinction
+## REM-09-390 — Replacement Application support distinction
 
 **Source**  
 Section 102 states that Application C supports the core post Schema but not the external design Schema.
@@ -109,7 +109,7 @@ Compliance scenario; Application replacement; support level.
 
 ---
 
-## REM-09-371 — Safe unsupported-Record identification
+## REM-09-391 — Safe unsupported-Record identification
 
 **Source**  
 Section 102 states that Application C displays the supported post and safely identifies the design Record as unsupported.
@@ -122,7 +122,7 @@ Compliance scenario; safe fallback; unsupported Record.
 
 ---
 
-## REM-09-372 — Replacement Application preserves unsupported Record
+## REM-09-392 — Replacement Application preserves unsupported Record
 
 **Source**  
 Section 102 states that Application C does not delete or rewrite the unsupported design Record.
@@ -135,7 +135,7 @@ Compliance scenario; unsupported Record; preservation.
 
 ---
 
-## REM-09-373 — Provider migration preserves Schemas and Records
+## REM-09-393 — Provider migration preserves Schemas and Records
 
 **Source**  
 Section 102 states that Provider B preserves both Schemas and all associated Records after Repository migration.
@@ -148,7 +148,7 @@ Compliance scenario; Provider migration; Schema and Record preservation.
 
 ---
 
-## REM-09-374 — Compatible Application retains external-Record access
+## REM-09-394 — Compatible Application retains external-Record access
 
 **Source**  
 Section 102 states that the design Record remains available to a compatible design Application after Provider migration.
@@ -161,7 +161,7 @@ Compliance scenario; compatible Application; post-migration availability.
 
 ---
 
-## REM-09-375 — New major Schema version preserves prior validity
+## REM-09-395 — New major Schema version preserves prior validity
 
 **Source**  
 Section 102 states that the Publisher releases v2 while the v1 Record remains valid.
@@ -174,7 +174,7 @@ Compliance scenario; Schema update; prior-version validity.
 
 ---
 
-## REM-09-376 — Optional migration profile
+## REM-09-396 — Optional migration profile
 
 **Source**  
 Section 102 states that the Schema Publisher provides an optional Migration Profile.
@@ -187,7 +187,7 @@ Compliance scenario; Migration Profile; permission.
 
 ---
 
-## REM-09-377 — User-approved deterministic conversion
+## REM-09-397 — User-approved deterministic conversion
 
 **Source**  
 Section 102 states that the user approves a deterministic conversion from v1 to v2.
@@ -200,7 +200,7 @@ Compliance scenario; user approval; deterministic conversion.
 
 ---
 
-## REM-09-378 — Conversion traceability material
+## REM-09-398 — Conversion traceability material
 
 **Source**  
 Section 102 states that the conversion records six named information categories.
@@ -213,7 +213,7 @@ Compliance scenario; conversion traceability; provenance.
 
 ---
 
-## REM-09-379 — Schema availability after Publisher disappearance
+## REM-09-399 — Schema availability after Publisher disappearance
 
 **Source**  
 Section 102 states that after Publisher closure, the Schema definition remains available through export, Registry mirrors and content-addressed copies.
@@ -226,7 +226,7 @@ Compliance scenario; Publisher disappearance; Schema availability.
 
 ---
 
-## REM-09-380 — Record remains preservable and verifiable after Publisher disappearance
+## REM-09-400 — Record remains preservable and verifiable after Publisher disappearance
 
 **Source**  
 Section 102 states that the user's design Record remains preservable and verifiable after the original Schema Publisher closes.
@@ -239,7 +239,7 @@ Compliance scenario; Record preservation; verifiability.
 
 ---
 
-## REM-09-381 — Basic Schema and Interoperability objective
+## REM-09-401 — Basic Schema and Interoperability objective
 
 **Source**  
 Section 102 states that the objective is satisfied when the scenario occurs without data loss, silent reinterpretation or Application ownership of the format.
@@ -262,8 +262,8 @@ Compliance objective; data integrity; format ownership boundary.
 
 ## Numbering verification
 
-- Previous endpoint: `REM-09-363`.
-- Current range: `REM-09-364` through `REM-09-381`.
+- Previous endpoint: `REM-09-383`.
+- Current range: `REM-09-384` through `REM-09-401`.
 - Eighteen identifiers are continuous, unique and source ordered.
 
 ## Traceability verification
