@@ -385,7 +385,7 @@ Private-capable Schemas may require an explicit choice rather than relying on a 
 
 # 4. Non-Normative Material Accounting
 
-- `REM-09-209–210`: monolithic and fragmented Record drawbacks remain risk analysis.
+- `REM-09-209` and `REM-09-210`: monolithic and fragmented Record drawbacks remain risk analysis.
 - `REM-09-213`: uniqueness cases remain examples.
 - `REM-09-216`: lifecycle categories in use remain examples rather than a closed vocabulary.
 - `REM-09-219`: transition graphs remain illustrative.
