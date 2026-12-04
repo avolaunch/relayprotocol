@@ -38,7 +38,7 @@ Provider-specific cursor portability boundary
 
 ### Statement
 
-A Provider-specific Event Cursor ****MUST** NOT** be assumed to be portable to another Provider.
+A Provider-specific Event Cursor **MUST NOT** be assumed to be portable to another Provider.
 
 ### Rationale
 
@@ -273,7 +273,7 @@ Event Cursor insufficiency qualification
 
 ### Statement
 
-A synchronising system ****MUST** NOT** assume that an Event Cursor alone is sufficient when Event retention has expired or the Event Stream has changed Providers.
+A synchronising system **MUST NOT** assume that an Event Cursor alone is sufficient when Event retention has expired or the Event Stream has changed Providers.
 
 ### Rationale
 
