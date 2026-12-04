@@ -104,7 +104,7 @@ No invisible indefinite retry
 
 ### Statement
 
-An Event Source ****SHOULD** NOT** retry delivery indefinitely without exposing the delivery-failure status.
+An Event Source **SHOULD NOT** retry delivery indefinitely without exposing the delivery-failure status.
 
 ### Rationale
 
@@ -335,7 +335,7 @@ Batching preserves Event identity and order
 
 ### Statement
 
-Event batching ****MUST** NOT** obscure individual Event identity or order.
+Event batching **MUST NOT** obscure individual Event identity or order.
 
 ### Rationale
 
@@ -425,7 +425,7 @@ Events unsuitable for coalescing
 
 ### Statement
 
-Events concerning security, Permission revocation, financial or legal matters, Repository Commit replication or auditable authority changes ****SHOULD** NOT** be coalesced.
+Events concerning security, Permission revocation, financial or legal matters, Repository Commit replication or auditable authority changes **SHOULD NOT** be coalesced.
 
 ### Rationale
 
