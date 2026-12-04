@@ -151,7 +151,7 @@ Non-normative; historical validation; infrastructure change.
 ## REM-09-053 — Schema-definition content
 
 **Source**  
-Section 14 states that a Schema definition should contain twenty named content categories.
+Section 14 states that a Schema definition should contain twenty-one named content categories.
 
 **Requirement**  
 A Schema definition SHOULD contain:
@@ -180,9 +180,6 @@ A Schema definition SHOULD contain:
 
 **Classification**  
 Schema definition; recommended metadata; validation and semantics.
-
-**Notes**  
-The source list contains twenty-one items when publisher signature is counted independently; this extraction preserves every listed item rather than the prose count.
 
 ---
 
