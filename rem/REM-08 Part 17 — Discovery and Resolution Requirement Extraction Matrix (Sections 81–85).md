@@ -161,20 +161,215 @@ Interoperability; output format; recommendation.
 
 ---
 
-## REM-08-459 — Equivalent resolution API operations supported
+## REM-08-459 — Resolve Relay Identifier
 
 **Source**  
-Section 84 states that a compliant implementation should support operations equivalent to the listed resolution, verification, status and retrieval operations.
+Section 84 lists resolving a Relay Identifier as an operation a compliant implementation should support or support equivalently.
 
 **Requirement**  
-A compliant implementation SHOULD support operations equivalent to resolving a Relay Identifier, resolving a Handle, verifying a Handle binding, reading the current Identity Document, reading an Identity Document version, verifying an Identity Document chain, reading Service Descriptors, reading protocol capabilities, reporting migration status, reporting identity status, refreshing cached resolution, detecting a stale document, detecting an Identity Document fork, reporting a resolution conflict, resolving a Record URI to the current Repository, and retrieving a signed migration notice.
+A compliant implementation SHOULD support an operation equivalent to resolving a Relay Identifier.
 
 **Classification**  
-Compliance; API operation coverage; recommendation.
+Resolution API; Relay Identifier; recommendation.
 
 ---
 
-## REM-08-460 — Exact resolution endpoint design remains deferred
+## REM-08-460 — Resolve Handle
+
+**Source**  
+Section 84 lists resolving a Handle as an operation a compliant implementation should support or support equivalently.
+
+**Requirement**  
+A compliant implementation SHOULD support an operation equivalent to resolving a Handle.
+
+**Classification**  
+Resolution API; Handle; recommendation.
+
+---
+
+## REM-08-461 — Verify Handle binding
+
+**Source**  
+Section 84 lists verifying a Handle binding as an operation a compliant implementation should support or support equivalently.
+
+**Requirement**  
+A compliant implementation SHOULD support an operation equivalent to verifying a Handle binding.
+
+**Classification**  
+Resolution API; Handle binding; recommendation.
+
+---
+
+## REM-08-462 — Read current Identity Document
+
+**Source**  
+Section 84 lists reading the current Identity Document as an operation a compliant implementation should support or support equivalently.
+
+**Requirement**  
+A compliant implementation SHOULD support an operation equivalent to reading the current Identity Document.
+
+**Classification**  
+Resolution API; current Identity Document; recommendation.
+
+---
+
+## REM-08-463 — Read Identity Document version
+
+**Source**  
+Section 84 lists reading an Identity Document version as an operation a compliant implementation should support or support equivalently.
+
+**Requirement**  
+A compliant implementation SHOULD support an operation equivalent to reading a specified Identity Document version.
+
+**Classification**  
+Resolution API; document version; recommendation.
+
+---
+
+## REM-08-464 — Verify Identity Document chain
+
+**Source**  
+Section 84 lists verifying an Identity Document chain as an operation a compliant implementation should support or support equivalently.
+
+**Requirement**  
+A compliant implementation SHOULD support an operation equivalent to verifying an Identity Document chain.
+
+**Classification**  
+Resolution API; document chain; recommendation.
+
+---
+
+## REM-08-465 — Read Service Descriptors
+
+**Source**  
+Section 84 lists reading Service Descriptors as an operation a compliant implementation should support or support equivalently.
+
+**Requirement**  
+A compliant implementation SHOULD support an operation equivalent to reading Service Descriptors.
+
+**Classification**  
+Resolution API; Service Descriptor; recommendation.
+
+---
+
+## REM-08-466 — Read protocol capabilities
+
+**Source**  
+Section 84 lists reading protocol capabilities as an operation a compliant implementation should support or support equivalently.
+
+**Requirement**  
+A compliant implementation SHOULD support an operation equivalent to reading protocol capabilities.
+
+**Classification**  
+Resolution API; protocol capability; recommendation.
+
+---
+
+## REM-08-467 — Report migration status
+
+**Source**  
+Section 84 lists reporting migration status as an operation a compliant implementation should support or support equivalently.
+
+**Requirement**  
+A compliant implementation SHOULD support an operation equivalent to reporting migration status.
+
+**Classification**  
+Resolution API; migration status; recommendation.
+
+---
+
+## REM-08-468 — Report identity status
+
+**Source**  
+Section 84 lists reporting identity status as an operation a compliant implementation should support or support equivalently.
+
+**Requirement**  
+A compliant implementation SHOULD support an operation equivalent to reporting identity status.
+
+**Classification**  
+Resolution API; identity status; recommendation.
+
+---
+
+## REM-08-469 — Refresh cached resolution
+
+**Source**  
+Section 84 lists refreshing cached resolution as an operation a compliant implementation should support or support equivalently.
+
+**Requirement**  
+A compliant implementation SHOULD support an operation equivalent to refreshing cached resolution.
+
+**Classification**  
+Resolution API; cache refresh; recommendation.
+
+---
+
+## REM-08-470 — Detect stale document
+
+**Source**  
+Section 84 lists detecting a stale document as an operation a compliant implementation should support or support equivalently.
+
+**Requirement**  
+A compliant implementation SHOULD support an operation equivalent to detecting a stale Identity Document.
+
+**Classification**  
+Resolution API; stale document; recommendation.
+
+---
+
+## REM-08-471 — Detect Identity Document fork
+
+**Source**  
+Section 84 lists detecting an Identity Document fork as an operation a compliant implementation should support or support equivalently.
+
+**Requirement**  
+A compliant implementation SHOULD support an operation equivalent to detecting an Identity Document fork.
+
+**Classification**  
+Resolution API; document fork; recommendation.
+
+---
+
+## REM-08-472 — Report resolution conflict
+
+**Source**  
+Section 84 lists reporting a resolution conflict as an operation a compliant implementation should support or support equivalently.
+
+**Requirement**  
+A compliant implementation SHOULD support an operation equivalent to reporting a resolution conflict.
+
+**Classification**  
+Resolution API; resolution conflict; recommendation.
+
+---
+
+## REM-08-473 — Resolve Record URI to current Repository
+
+**Source**  
+Section 84 lists resolving a Record URI to the current Repository as an operation a compliant implementation should support or support equivalently.
+
+**Requirement**  
+A compliant implementation SHOULD support an operation equivalent to resolving a Record URI to the Relay Identity's current Repository.
+
+**Classification**  
+Resolution API; Record URI; current Repository.
+
+---
+
+## REM-08-474 — Retrieve signed migration notice
+
+**Source**  
+Section 84 lists retrieving a signed migration notice as an operation a compliant implementation should support or support equivalently.
+
+**Requirement**  
+A compliant implementation SHOULD support an operation equivalent to retrieving a signed migration notice.
+
+**Classification**  
+Resolution API; signed migration notice; recommendation.
+
+---
+
+## REM-08-475 — Exact resolution endpoint design remains deferred
 
 **Source**  
 Section 84: “The exact endpoint design will be defined later.”
@@ -187,7 +382,7 @@ Unresolved; endpoint design; provisional interface boundary.
 
 ---
 
-## REM-08-461 — Handle resolves to, but does not replace, Relay Identifier
+## REM-08-476 — Handle resolves to, but does not replace, Relay Identifier
 
 **Source**  
 Section 85, Invariant 1.
@@ -200,7 +395,7 @@ Invariant; Handle; Relay Identifier.
 
 ---
 
-## REM-08-462 — Handle change preserves Relay Identifier
+## REM-08-477 — Handle change preserves Relay Identifier
 
 **Source**  
 Section 85, Invariant 2.
@@ -213,7 +408,7 @@ Invariant; Handle change; identifier continuity.
 
 ---
 
-## REM-08-463 — Provider change preserves Relay Identifier
+## REM-08-478 — Provider change preserves Relay Identifier
 
 **Source**  
 Section 85, Invariant 3.
@@ -226,7 +421,7 @@ Invariant; Provider change; identifier continuity.
 
 ---
 
-## REM-08-464 — Service URL is not permanent identity
+## REM-08-479 — Service URL is not permanent identity
 
 **Source**  
 Section 85, Invariant 4.
@@ -239,7 +434,7 @@ Invariant; Service URL; identity semantics.
 
 ---
 
-## REM-08-465 — Released Handle does not transfer historical continuity
+## REM-08-480 — Released Handle does not transfer historical continuity
 
 **Source**  
 Section 85, Invariant 5.
@@ -252,7 +447,7 @@ Invariant; Handle reassignment; historical continuity.
 
 ---
 
-## REM-08-466 — Current Provider cannot be sole replacement-document authority
+## REM-08-481 — Current Provider cannot be sole replacement-document authority
 
 **Source**  
 Section 85, Invariant 6.
@@ -265,7 +460,7 @@ Invariant; Provider independence; replacement authority.
 
 ---
 
-## REM-08-467 — Resolver response independently verifiable
+## REM-08-482 — Resolver response independently verifiable
 
 **Source**  
 Section 85, Invariant 7.
@@ -278,7 +473,7 @@ Invariant; resolver response; independent verification.
 
 ---
 
-## REM-08-468 — Search ranking does not determine authority
+## REM-08-483 — Search ranking does not determine authority
 
 **Source**  
 Section 85, Invariant 8.
@@ -291,7 +486,7 @@ Invariant; search ranking; authority boundary.
 
 ---
 
-## REM-08-469 — Read-only mirror not presented as canonical writer
+## REM-08-484 — Read-only mirror not presented as canonical writer
 
 **Source**  
 Section 85, Invariant 9.
@@ -304,7 +499,7 @@ Invariant; read-only mirror; canonical write authority.
 
 ---
 
-## REM-08-470 — Migration redirect verified before following
+## REM-08-485 — Migration redirect verified before following
 
 **Source**  
 Section 85, Invariant 10.
@@ -317,7 +512,7 @@ Invariant; migration redirect; authority verification.
 
 ---
 
-## REM-08-471 — Conflicting current documents produce detectable conflict
+## REM-08-486 — Conflicting current documents produce detectable conflict
 
 **Source**  
 Section 85, Invariant 11.
@@ -330,7 +525,7 @@ Invariant; document conflict; detectability.
 
 ---
 
-## REM-08-472 — Repository unavailability does not negate identity existence
+## REM-08-487 — Repository unavailability does not negate identity existence
 
 **Source**  
 Section 85, Invariant 12.
@@ -343,7 +538,7 @@ Invariant; Repository availability; identity existence.
 
 ---
 
-## REM-08-473 — Pseudonymous Relay Identity valid
+## REM-08-488 — Pseudonymous Relay Identity valid
 
 **Source**  
 Section 85, Invariant 13.
@@ -356,7 +551,7 @@ Invariant; pseudonymity; permission.
 
 ---
 
-## REM-08-474 — Moderation or blocking not represented as resolution failure
+## REM-08-489 — Moderation or blocking not represented as resolution failure
 
 **Source**  
 Section 85, Invariant 14.
@@ -369,7 +564,7 @@ Invariant; moderation; blocking; resolution status.
 
 ---
 
-## REM-08-475 — Terminated Relay Identifier never reassigned
+## REM-08-490 — Terminated Relay Identifier never reassigned
 
 **Source**  
 Section 85, Invariant 15.
@@ -392,8 +587,8 @@ Invariant; termination; identifier permanence.
 ## Numbering verification
 
 - Previous endpoint: `REM-08-447`.
-- Current range: `REM-08-448` through `REM-08-475`.
-- Twenty-eight identifiers are continuous, unique and source ordered.
+- Current range: `REM-08-448` through `REM-08-490`.
+- Forty-three identifiers are continuous, unique and source ordered.
 
 ## Traceability verification
 

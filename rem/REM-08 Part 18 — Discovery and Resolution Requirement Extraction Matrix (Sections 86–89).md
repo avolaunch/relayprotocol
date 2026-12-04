@@ -6,7 +6,7 @@
 
 This document extracts protocol requirements from Sections 86–89 of `design-notes/08-discovery-and-resolution-model.md`.
 
-The authoritative design source remains the sole normative source. This final REM-08 part continues the sequence from `REM-08-475`.
+The authoritative design source remains the sole normative source. This final REM-08 part continues the sequence from `REM-08-490`.
 
 ---
 
@@ -14,11 +14,11 @@ The authoritative design source remains the sole normative source. This final RE
 
 This part covers the compliance scenario, open design questions, provisional Relay v0.1 decisions and the core Discovery and Resolution principle.
 
-Requirement identifiers continue at `REM-08-476`.
+Requirement identifiers continue at `REM-08-491`.
 
 ---
 
-## REM-08-476 — Basic implementation passes the compliance scenario
+## REM-08-491 — Basic implementation passes the compliance scenario
 
 **Source**  
 Section 86: “A basic Discovery and Resolution implementation should pass the following test.”
@@ -31,7 +31,7 @@ Compliance scenario; implementation; recommendation.
 
 ---
 
-## REM-08-477 — Scenario identities and values are non-normative fixtures
+## REM-08-492 — Scenario identities and values are non-normative fixtures
 
 **Source**  
 Section 86 uses Alice, Application X, Providers A–C, example identifiers, Handles and a Record URI.
@@ -44,7 +44,7 @@ Non-normative; compliance fixture; illustrative values.
 
 ---
 
-## REM-08-478 — Compliance scenario verifies bidirectional Handle binding
+## REM-08-493 — Compliance scenario verifies bidirectional Handle binding
 
 **Source**  
 Section 86 states that Alice's domain and Identity Document both confirm the Handle binding.
@@ -57,7 +57,7 @@ Compliance scenario; bidirectional Handle verification; recommendation.
 
 ---
 
-## REM-08-479 — Compliance scenario resolves Handle and verifies current document
+## REM-08-494 — Compliance scenario resolves Handle and verifies current document
 
 **Source**  
 Section 86 states that Application X resolves Alice's Handle to her Relay Identifier, then retrieves and verifies her current Identity Document.
@@ -70,7 +70,7 @@ Compliance scenario; Handle resolution; Identity Document verification.
 
 ---
 
-## REM-08-480 — Compliance scenario resolves Record URI through current Repository
+## REM-08-495 — Compliance scenario resolves Record URI through current Repository
 
 **Source**  
 Section 86 states that Application X resolves Alice's current Repository Service and retrieves the Record identified by a Record URI.
@@ -83,7 +83,7 @@ Compliance scenario; Record URI; Repository resolution.
 
 ---
 
-## REM-08-481 — Migration document retains Relay Identifier
+## REM-08-496 — Migration document retains Relay Identifier
 
 **Source**  
 Section 86 states that the post-migration Identity Document retains `rid:relay:alice`.
@@ -96,7 +96,7 @@ Compliance scenario; migration; identifier continuity.
 
 ---
 
-## REM-08-482 — Migration document references predecessor
+## REM-08-497 — Migration document references predecessor
 
 **Source**  
 Section 86 states that the post-migration Identity Document references the previous document.
@@ -109,7 +109,7 @@ Compliance scenario; migration; document chain.
 
 ---
 
-## REM-08-483 — Migration document updates Service locations
+## REM-08-498 — Migration document updates Service locations
 
 **Source**  
 Section 86 states that the post-migration Identity Document points Repository and authorisation Services to Provider B.
@@ -122,7 +122,7 @@ Compliance scenario; migration; Service location.
 
 ---
 
-## REM-08-484 — Migration document signed by valid identity authority
+## REM-08-499 — Migration document signed by valid identity authority
 
 **Source**  
 Section 86 states that the post-migration Identity Document is signed by valid identity authority.
@@ -135,7 +135,7 @@ Compliance scenario; migration; authority signature.
 
 ---
 
-## REM-08-485 — Stale application cache is refreshed and verified
+## REM-08-500 — Stale application cache is refreshed and verified
 
 **Source**  
 Section 86 states that Provider A returns a signed migration notice and Application X refreshes the Identity Document, verifies Provider B and updates its cache.
@@ -148,7 +148,7 @@ Compliance scenario; stale cache; migration notice.
 
 ---
 
-## REM-08-486 — Handle change preserves Relay Identifier
+## REM-08-501 — Handle change preserves Relay Identifier
 
 **Source**  
 Section 86 states that Alice changes her preferred Handle while her Relay Identifier remains unchanged.
@@ -161,7 +161,7 @@ Compliance scenario; Handle change; identifier continuity.
 
 ---
 
-## REM-08-487 — Existing references survive Handle change
+## REM-08-502 — Existing references survive Handle change
 
 **Source**  
 Section 86 states that existing relationships and Record URIs continue to refer to Alice's Relay Identifier after her Handle changes.
@@ -174,7 +174,7 @@ Compliance scenario; persistent reference; Handle change.
 
 ---
 
-## REM-08-488 — Handle reassignment does not transfer history
+## REM-08-503 — Handle reassignment does not transfer history
 
 **Source**  
 Section 86 states that historical Records and relationships remain linked to Alice's Relay Identifier and do not transfer to the old Handle's new holder.
@@ -187,7 +187,7 @@ Compliance scenario; Handle reassignment; historical continuity.
 
 ---
 
-## REM-08-489 — Provider failure recovery remains independently authoritative
+## REM-08-504 — Provider failure recovery remains independently authoritative
 
 **Source**  
 Section 86 states that Alice uses independent recovery authority to publish a new Identity Document pointing to Provider C.
@@ -200,7 +200,7 @@ Compliance scenario; Provider failure; recovery authority.
 
 ---
 
-## REM-08-490 — Resolvers verify recovery chain before returning new Provider
+## REM-08-505 — Resolvers verify recovery chain before returning new Provider
 
 **Source**  
 Section 86 states that resolvers verify the recovery chain and return Provider C as current.
@@ -213,7 +213,7 @@ Compliance scenario; recovery chain; resolver verification.
 
 ---
 
-## REM-08-491 — Basic objective preserves identity and Provider independence
+## REM-08-506 — Basic objective preserves identity and Provider independence
 
 **Source**  
 Section 86 states that the basic objective is satisfied when the events occur without creating a new identity or depending permanently on a former Provider.
@@ -226,7 +226,7 @@ Compliance objective; identity continuity; Provider independence.
 
 ---
 
-## REM-08-492 — Relay Identifier method remains unresolved
+## REM-08-507 — Relay Identifier method remains unresolved
 
 **Source**  
 Section 87.1 asks whether Relay should define a new identifier method or adopt an existing decentralised identifier format.
@@ -239,7 +239,7 @@ Unresolved; Relay Identifier method; design choice.
 
 ---
 
-## REM-08-493 — Authoritative document publication remains unresolved
+## REM-08-508 — Authoritative document publication remains unresolved
 
 **Source**  
 Section 87.2 asks where the current Identity Document is published so the active Provider cannot block migration.
@@ -252,7 +252,7 @@ Unresolved; document publication; migration independence.
 
 ---
 
-## REM-08-494 — Resolver network architecture remains unresolved
+## REM-08-509 — Resolver network architecture remains unresolved
 
 **Source**  
 Section 87.3 asks whether Relay should use replicated resolvers, a transparency log, domain resolution, an existing identifier network or a hybrid.
@@ -265,7 +265,7 @@ Unresolved; resolver network; architecture.
 
 ---
 
-## REM-08-495 — Root Authority custody remains unresolved
+## REM-08-510 — Root Authority custody remains unresolved
 
 **Source**  
 Section 87.4 asks how ordinary users retain Provider-independent identity authority without managing raw cryptographic keys.
@@ -278,7 +278,7 @@ Unresolved; Root Authority; key custody.
 
 ---
 
-## REM-08-496 — Handle format remains unresolved
+## REM-08-511 — Handle format remains unresolved
 
 **Source**  
 Section 87.5 asks whether Relay should standardise domain Handles, `@user@domain` Handles, both or another form.
@@ -291,7 +291,7 @@ Unresolved; Handle format; standardisation.
 
 ---
 
-## REM-08-497 — Handle expiration remains unresolved
+## REM-08-512 — Handle expiration remains unresolved
 
 **Source**  
 Section 87.6 asks how quickly a released Handle should become available for reassignment.
@@ -304,7 +304,7 @@ Unresolved; Handle expiration; reassignment.
 
 ---
 
-## REM-08-498 — Handle-reassignment warning duration remains unresolved
+## REM-08-513 — Handle-reassignment warning duration remains unresolved
 
 **Source**  
 Section 87.7 asks how long applications should warn that a Handle has changed owners.
@@ -317,7 +317,7 @@ Unresolved; reassignment warning; application behaviour.
 
 ---
 
-## REM-08-499 — Resolver-disagreement algorithm remains unresolved
+## REM-08-514 — Resolver-disagreement algorithm remains unresolved
 
 **Source**  
 Section 87.8 asks which exact algorithm clients should use for competing document chains.
@@ -330,7 +330,7 @@ Unresolved; resolver disagreement; conflict algorithm.
 
 ---
 
-## REM-08-500 — Identity Document privacy boundary remains unresolved
+## REM-08-515 — Identity Document privacy boundary remains unresolved
 
 **Source**  
 Section 87.9 asks which Service details must be public and which may be disclosed only to authorised applications.
@@ -343,7 +343,7 @@ Unresolved; Identity Document privacy; Service disclosure.
 
 ---
 
-## REM-08-501 — Recovery publication fallback remains unresolved
+## REM-08-516 — Recovery publication fallback remains unresolved
 
 **Source**  
 Section 87.10 asks how a controller publishes a recovery Identity Document when the Provider is gone, the domain expired and normal devices are lost.
@@ -356,7 +356,7 @@ Unresolved; recovery publication; multi-channel failure.
 
 ---
 
-## REM-08-502 — Transparency-log use remains unresolved
+## REM-08-517 — Transparency-log use remains unresolved
 
 **Source**  
 Section 87.11 asks whether high-authority Identity Document updates should be published to independent transparency logs.
@@ -369,7 +369,7 @@ Unresolved; transparency log; high-authority update.
 
 ---
 
-## REM-08-503 — Offline evidence and trust duration remain unresolved
+## REM-08-518 — Offline evidence and trust duration remain unresolved
 
 **Source**  
 Section 87.12 asks what minimum evidence an offline identity package should contain and how long it may be trusted.
@@ -382,7 +382,7 @@ Unresolved; offline resolution; evidence and freshness.
 
 ---
 
-## REM-08-504 — Permanent non-semantic identifier is provisional
+## REM-08-519 — Permanent non-semantic identifier is provisional
 
 **Source**  
 Section 88 provisionally assumes every identity has one permanent, non-semantic Relay Identifier.
@@ -395,7 +395,7 @@ Provisional; v0.1; identifier permanence.
 
 ---
 
-## REM-08-505 — Handle properties are provisional
+## REM-08-520 — Handle properties are provisional
 
 **Source**  
 Section 88 provisionally assumes Handles are optional, human-readable and replaceable.
@@ -408,7 +408,7 @@ Provisional; v0.1; Handle properties.
 
 ---
 
-## REM-08-506 — Domain Handles are provisionally supported
+## REM-08-521 — Domain Handles are provisionally supported
 
 **Source**  
 Section 88 provisionally assumes domain-based Handles are supported.
@@ -421,7 +421,7 @@ Provisional; v0.1; domain Handle.
 
 ---
 
-## REM-08-507 — Provider-issued Handles are provisionally less portable
+## REM-08-522 — Provider-issued Handles are provisionally less portable
 
 **Source**  
 Section 88 provisionally assumes Provider-issued Handles are allowed but treated as less portable.
@@ -434,7 +434,7 @@ Provisional; v0.1; Provider-issued Handle.
 
 ---
 
-## REM-08-508 — Bidirectional Handle verification is provisional
+## REM-08-523 — Bidirectional Handle verification is provisional
 
 **Source**  
 Section 88 provisionally assumes Handle verification is bidirectional.
@@ -447,7 +447,7 @@ Provisional; v0.1; Handle verification.
 
 ---
 
-## REM-08-509 — Signed and versioned Identity Document is provisional
+## REM-08-524 — Signed and versioned Identity Document is provisional
 
 **Source**  
 Section 88 provisionally assumes the Identity Document is signed and versioned.
@@ -460,7 +460,7 @@ Provisional; v0.1; Identity Document.
 
 ---
 
-## REM-08-510 — Predecessor reference is provisional
+## REM-08-525 — Predecessor reference is provisional
 
 **Source**  
 Section 88 provisionally assumes each Identity Document references its predecessor.
@@ -473,7 +473,7 @@ Provisional; v0.1; document chain.
 
 ---
 
-## REM-08-511 — Service discovery through current document is provisional
+## REM-08-526 — Service discovery through current document is provisional
 
 **Source**  
 Section 88 provisionally assumes Service locations are discovered through the current Identity Document.
@@ -486,7 +486,7 @@ Provisional; v0.1; Service discovery.
 
 ---
 
-## REM-08-512 — Applications store Relay Identifiers provisionally
+## REM-08-527 — Applications store Relay Identifiers provisionally
 
 **Source**  
 Section 88 provisionally assumes applications store Relay Identifiers rather than permanent Provider URLs.
@@ -499,7 +499,7 @@ Provisional; v0.1; application storage.
 
 ---
 
-## REM-08-513 — Independently verifiable resolver documents are provisional
+## REM-08-528 — Independently verifiable resolver documents are provisional
 
 **Source**  
 Section 88 provisionally assumes resolvers return independently verifiable documents.
@@ -512,7 +512,7 @@ Provisional; v0.1; resolver output.
 
 ---
 
-## REM-08-514 — Multiple compatible resolvers are provisional
+## REM-08-529 — Multiple compatible resolvers are provisional
 
 **Source**  
 Section 88 provisionally assumes several compatible resolver Services may exist.
@@ -525,7 +525,7 @@ Provisional; v0.1; resolver diversity.
 
 ---
 
-## REM-08-515 — Active Provider is not sole update authority provisionally
+## REM-08-530 — Active Provider is not sole update authority provisionally
 
 **Source**  
 Section 88 provisionally assumes the active Provider is not the sole identity-update authority.
@@ -538,7 +538,7 @@ Provisional; v0.1; Provider independence.
 
 ---
 
-## REM-08-516 — Signed migration notices remain non-authoritative provisionally
+## REM-08-531 — Signed migration notices remain non-authoritative provisionally
 
 **Source**  
 Section 88 provisionally assumes migration notices are signed but not independently authoritative.
@@ -551,7 +551,7 @@ Provisional; v0.1; migration notice.
 
 ---
 
-## REM-08-517 — Visible conflict state is provisional
+## REM-08-532 — Visible conflict state is provisional
 
 **Source**  
 Section 88 provisionally assumes conflicting Identity Documents create a visible resolution-conflict state.
@@ -564,7 +564,7 @@ Provisional; v0.1; conflict visibility.
 
 ---
 
-## REM-08-518 — Record URI resolution order is provisional
+## REM-08-533 — Record URI resolution order is provisional
 
 **Source**  
 Section 88 provisionally assumes Record URIs are resolved by first resolving the identity's current Repository Service.
@@ -577,7 +577,7 @@ Provisional; v0.1; Record URI resolution.
 
 ---
 
-## REM-08-519 — Discovery remains separate from cryptographic resolution provisionally
+## REM-08-534 — Discovery remains separate from cryptographic resolution provisionally
 
 **Source**  
 Section 88 provisionally assumes search and discovery remain separate from cryptographic resolution.
@@ -590,7 +590,7 @@ Provisional; v0.1; separation of concerns.
 
 ---
 
-## REM-08-520 — Hybrid first implementation is provisionally permitted
+## REM-08-535 — Hybrid first implementation is provisionally permitted
 
 **Source**  
 Section 88 provisionally assumes the first implementation may combine domain verification, signed document chains and replicated resolver nodes.
@@ -603,7 +603,7 @@ Provisional; v0.1; implementation architecture.
 
 ---
 
-## REM-08-521 — Core Discovery and Resolution principle
+## REM-08-536 — Core Discovery and Resolution principle
 
 **Source**  
 Section 89 states the model's core rule.
@@ -626,10 +626,10 @@ Core principle; permanent identity; current Service resolution.
 
 ## Numbering verification
 
-- Previous endpoint: `REM-08-475`.
-- Current range: `REM-08-476` through `REM-08-521`.
+- Previous endpoint: `REM-08-490`.
+- Current range: `REM-08-491` through `REM-08-536`.
 - Forty-six identifiers are continuous, unique and source ordered.
-- Complete REM-08 range: `REM-08-001` through `REM-08-521`.
+- Complete REM-08 range: `REM-08-001` through `REM-08-536`.
 
 ## Traceability verification
 
