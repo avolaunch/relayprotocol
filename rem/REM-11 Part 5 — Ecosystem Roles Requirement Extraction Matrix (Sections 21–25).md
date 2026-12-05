@@ -332,7 +332,7 @@ Independent Verifier; limitations; prohibitions.
 
 ---
 
-## REM-11-127 — Verification-scope declaration
+## REM-11-127 — Independent Verifier scope declaration
 
 **Source**  
 Section 25.3 lists the verification scopes a Verifier must distinguish.
