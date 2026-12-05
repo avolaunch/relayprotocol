@@ -18,7 +18,7 @@ The authoritative design source remains `design-notes/10-event-and-synchronisati
 
 # 2. Scope
 
-This part covers Section 124 and `REM-10-420–440`. Sections 125–127 open questions, provisional decisions and core principle is deferred.
+This part covers Section 124 and `REM-10-420–440`. Sections 125–127 open questions, provisional decisions and core principle are deferred.
 
 ---
 
