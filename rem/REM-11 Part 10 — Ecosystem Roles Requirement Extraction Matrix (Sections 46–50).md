@@ -122,7 +122,7 @@ Non-normative; role verification; illustrative states.
 
 ---
 
-## REM-11-200 — Verification-scope declaration
+## REM-11-200 — Role-verification scope declaration
 
 **Source**  
 Section 48 states that verification must specify what was verified.
