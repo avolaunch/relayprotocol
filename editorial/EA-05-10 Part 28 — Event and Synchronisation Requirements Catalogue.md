@@ -18,7 +18,7 @@ The authoritative design source remains `design-notes/10-event-and-synchronisati
 
 # 2. Scope
 
-This part covers Sections 125–127 and `REM-10-441–472`. No later sections in the authoritative Event and Synchronisation design note exists.
+This part covers Sections 125–127 and `REM-10-441–472`. There are no later sections in the authoritative Event and Synchronisation design note.
 
 ---
 
