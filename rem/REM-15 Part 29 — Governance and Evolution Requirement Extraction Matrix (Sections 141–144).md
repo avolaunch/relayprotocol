@@ -50,7 +50,7 @@ Non-normative; open question; patent policy; royalty free; independent implement
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes governance is stewardship rather than ownership.
+**Provisional — Relay v0.1:** governance **MUST** be treated as stewardship rather than ownership.
 
 **Classification**  
 Provisional; v0.1; governance; stewardship; ownership.
@@ -63,7 +63,7 @@ Provisional; v0.1; governance; stewardship; ownership.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes the Continuity Principle is Relay’s primary constitutional rule.
+**Provisional — Relay v0.1:** the Continuity Principle **MUST** be treated as Relay’s primary constitutional rule.
 
 **Classification**  
 Provisional; v0.1; Continuity Principle; constitution.
@@ -76,7 +76,7 @@ Provisional; v0.1; Continuity Principle; constitution.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes constitutional principles remain separate from replaceable technical mechanisms.
+**Provisional — Relay v0.1:** constitutional principles **MUST** remain separate from replaceable technical mechanisms.
 
 **Classification**  
 Provisional; v0.1; constitutional principle; technical mechanism; replaceability.
@@ -89,7 +89,7 @@ Provisional; v0.1; constitutional principle; technical mechanism; replaceability
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes substantial changes use a public proposal process.
+**Provisional — Relay v0.1:** substantial changes **MUST** use a public proposal process.
 
 **Classification**  
 Provisional; v0.1; substantial change; public proposal.
@@ -102,7 +102,7 @@ Provisional; v0.1; substantial change; public proposal.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes change categories have different review thresholds.
+**Provisional — Relay v0.1:** change categories **MUST** have different review thresholds.
 
 **Classification**  
 Provisional; v0.1; change category; review threshold.
@@ -115,7 +115,7 @@ Provisional; v0.1; change category; review threshold.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes major features require implementation evidence.
+**Provisional — Relay v0.1:** major features **MUST** require implementation evidence.
 
 **Classification**  
 Provisional; v0.1; major feature; implementation evidence.
@@ -128,7 +128,7 @@ Provisional; v0.1; major feature; implementation evidence.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes the official specification remains authoritative over implementations.
+**Provisional — Relay v0.1:** the official specification **MUST** remain authoritative over implementations.
 
 **Classification**  
 Provisional; v0.1; official specification; implementation; authority.
@@ -141,7 +141,7 @@ Provisional; v0.1; official specification; implementation; authority.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes reference implementations do not define protocol behaviour through popularity.
+**Provisional — Relay v0.1:** reference implementations **MUST NOT** define protocol behaviour through popularity.
 
 **Classification**  
 Provisional; v0.1; reference implementation; protocol behaviour; popularity.
@@ -154,7 +154,7 @@ Provisional; v0.1; reference implementation; protocol behaviour; popularity.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes core Schemas remain deliberately limited.
+**Provisional — Relay v0.1:** core Schemas **MUST** remain deliberately limited.
 
 **Classification**  
 Provisional; v0.1; core Schema; limitation.
@@ -167,7 +167,7 @@ Provisional; v0.1; core Schema; limitation.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes third-party Schemas do not require central approval.
+**Provisional — Relay v0.1:** third-party Schemas **MUST NOT** require central approval.
 
 **Classification**  
 Provisional; v0.1; third-party Schema; central approval.
@@ -180,7 +180,7 @@ Provisional; v0.1; third-party Schema; central approval.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes conformance tests remain open and linked to normative requirements.
+**Provisional — Relay v0.1:** conformance tests **MUST** remain open and linked to normative requirements.
 
 **Classification**  
 Provisional; v0.1; conformance test; openness; normative traceability.
@@ -193,7 +193,7 @@ Provisional; v0.1; conformance test; openness; normative traceability.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes conflicts of interest and major funding sources are disclosed.
+**Provisional — Relay v0.1:** conflicts of interest and major funding sources **MUST** be disclosed.
 
 **Classification**  
 Provisional; v0.1; conflict of interest; funding; disclosure.
@@ -206,7 +206,7 @@ Provisional; v0.1; conflict of interest; funding; disclosure.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes emergency security processes are limited and later reviewed.
+**Provisional — Relay v0.1:** emergency security processes **MUST** be limited and later reviewed.
 
 **Classification**  
 Provisional; v0.1; security emergency; limitation; later review.
@@ -219,7 +219,7 @@ Provisional; v0.1; security emergency; limitation; later review.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes historical specifications, Schemas and decisions remain publicly archived.
+**Provisional — Relay v0.1:** historical specifications, Schemas and decisions **MUST** remain publicly archived.
 
 **Classification**  
 Provisional; v0.1; historical specification; Schema; decision; public archive.
@@ -232,7 +232,7 @@ Provisional; v0.1; historical specification; Schema; decision; public archive.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes implementation remains open to commercial and non-commercial parties.
+**Provisional — Relay v0.1:** implementation **MUST** remain open to commercial and non-commercial parties.
 
 **Classification**  
 Provisional; v0.1; implementation; commercial; non-commercial; openness.
@@ -245,7 +245,7 @@ Provisional; v0.1; implementation; commercial; non-commercial; openness.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes no single Provider, Application or certification body is mandatory.
+**Provisional — Relay v0.1:** a single Provider, Application or certification body **MUST NOT** be mandatory.
 
 **Classification**  
 Provisional; v0.1; Provider; Application; certification body; mandatory intermediary.
@@ -258,7 +258,7 @@ Provisional; v0.1; Provider; Application; certification body; mandatory intermed
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 assumes the Stewardship Body must itself remain replaceable.
+**Provisional — Relay v0.1:** the Stewardship Body **MUST** remain replaceable.
 
 **Classification**  
 Provisional; v0.1; Stewardship Body; replaceability.
@@ -271,7 +271,7 @@ Provisional; v0.1; Stewardship Body; replaceability.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision with unresolved details:** the exact legal institution, voting system and constitutional amendment process remain unresolved.
+**Provisional — Relay v0.1; unresolved details:** the exact legal institution, voting system and constitutional amendment process **MUST** remain unresolved.
 
 **Classification**  
 Provisional; unresolved; legal institution; voting; constitutional amendment.
@@ -284,7 +284,7 @@ Provisional; unresolved; legal institution; voting; constitutional amendment.
 Section 143 defines the associated governance and evolution requirement.
 
 **Requirement**  
-**Provisional Decision:** Relay v0.1 may begin under lightweight interim stewardship before transitioning to a formal independent structure.
+**Provisional — Relay v0.1:** Relay **MAY** begin under lightweight interim stewardship before transitioning to a formal independent structure.
 
 **Classification**  
 Provisional; v0.1; interim stewardship; transition; independent structure; permission.
