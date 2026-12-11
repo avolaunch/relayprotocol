@@ -161,7 +161,7 @@ Application invariant; AI inference; model training; Permission separation.
 
 ---
 
-## REM-13-249 — Event receipt does not grant write authority
+## REM-13-249 — Event-trigger write-authority invariant
 
 **Source**  
 Section 101, Invariant 12 states this rule must always remain true.
