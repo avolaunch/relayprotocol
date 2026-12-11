@@ -73,14 +73,13 @@ Section 144's core governance principle is extracted as `REM-15-304`. Its closin
 
 The series contains:
 
-- 241 non-provisional normative entries;
+- 260 normative entries, including 19 explicitly provisional Relay v0.1 decisions;
 - 45 explicitly non-normative entries, including 17 unresolved questions;
 - 28 other explicitly non-normative examples, factors or scenarios;
-- fifteen individually extracted Governance Invariants;
-- nineteen explicitly provisional Relay v0.1 decisions; and
+- fifteen individually extracted Governance Invariants; and
 - one non-provisional core governance principle.
 
-Every non-provisional normative entry contains an emphasised **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT** or **MAY** effect.
+Every normative entry contains an emphasised **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT** or **MAY** effect.
 
 Illustrative governance structures, transfer triggers, licence models, scenarios, actors, institutional arrangements and legal-policy examples remain non-normative.
 
@@ -95,11 +94,12 @@ The cross-file review identified:
 
 The requirement meanings, identifiers, source references and classifications were distinct. The defects were editorial rather than substantive.
 
-They were remediated in three tightly scoped commits:
+They were remediated in four tightly scoped commits:
 
 - `dd4db51d6b8709a2729cce30104ac3a42da7291e` — made both negative invariants explicit **MUST NOT** statements;
 - `c85fd09487dbc6f9b2f63794b76a65d90032a973` — disambiguated the replaceability invariant title; and
-- `8ed5552ec5285e18213004fcafaa9f3d10666d6d` — disambiguated two provisional-decision titles.
+- `8ed5552ec5285e18213004fcafaa9f3d10666d6d` — disambiguated two provisional-decision titles; and
+- `97403f9b1f722fe67846d5da0c0ea3969d12165e` — made all Section 143 decisions retain the established provisional marker and explicit operative modal.
 
 Post-remediation verification confirms no identifier gap, duplicate identifier, duplicate title, duplicate requirement text, incomplete entry or missing operative modal remains.
 
@@ -155,7 +155,7 @@ All fifteen Section 117 invariants remain individually traceable at `REM-15-245�
 
 All seventeen open questions remain unresolved. No permanent institution, voting model, constitutional amendment threshold, representation formula, namespace allocation, proposal name, reference-implementation owner, certification-recognition regime, funding model, governance-key scheme, succession test or patent framework is invented.
 
-All nineteen Section 143 decisions remain visibly marked **Provisional Decision** at `REM-15-285–303`. The unresolved institutional mechanics remain explicit at `REM-15-302`.
+All nineteen Section 143 decisions remain visibly marked **Provisional — Relay v0.1** at `REM-15-285–303`. The unresolved institutional mechanics remain explicit at `REM-15-302`.
 
 `REM-15-304` remains the non-provisional core governance principle.
 
@@ -170,7 +170,7 @@ All nineteen Section 143 decisions remain visibly marked **Provisional Decision*
 | REM-15-001–305 continuous and unique | Pass |
 | Source, Requirement and Classification fields complete | Pass |
 | Duplicate identifiers, titles and statements absent | Pass |
-| Operative modal present in all 241 non-provisional normative entries | Pass |
+| Operative modal present in all 260 normative entries | Pass |
 | Forty-five non-normative entries explicitly marked | Pass |
 | Seventeen open questions unresolved | Pass |
 | Fifteen Governance Invariants independently traceable | Pass |
