@@ -122,7 +122,7 @@ Provisional; v0.1; major feature; implementation evidence.
 
 ---
 
-## REM-15-291 — Official specification authority
+## REM-15-291 — Provisional official specification authority
 
 **Source**  
 Section 143 defines the associated governance and evolution requirement.
@@ -252,7 +252,7 @@ Provisional; v0.1; Provider; Application; certification body; mandatory intermed
 
 ---
 
-## REM-15-301 — Replaceable Stewardship Body
+## REM-15-301 — Provisional replaceable Stewardship Body
 
 **Source**  
 Section 143 defines the associated governance and evolution requirement.
