@@ -10,6 +10,8 @@
 
 **Specification Type:** Normative Requirements Catalogue
 
+**Review Basis:** `EA-05R-15 — Governance and Evolution Requirements Catalogue Review` — Complete
+
 ---
 
 ## Abstract
