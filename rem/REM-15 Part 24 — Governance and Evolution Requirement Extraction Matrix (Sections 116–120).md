@@ -213,7 +213,7 @@ Governance invariant; implementation; legal openness; technical openness; indepe
 
 ---
 
-## REM-15-259 — Replaceable governance body
+## REM-15-259 — Governance invariant — replaceable governance body
 
 **Source**  
 Section 117 defines the associated governance and evolution requirement.
