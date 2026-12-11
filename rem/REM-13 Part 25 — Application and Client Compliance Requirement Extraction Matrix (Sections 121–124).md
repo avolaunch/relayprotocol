@@ -47,7 +47,7 @@ Provisional; v0.1; Application; Client; unified compliance model.
 
 ---
 
-## REM-13-268 — Profile-specific compliance claims
+## REM-13-268 — Provisional profile-specific compliance claims
 
 **Source**  
 Section 123 provisionally assumes this Relay v0.1 Application decision.
@@ -281,7 +281,7 @@ Provisional; v0.1; proprietary experience; design; permission.
 
 ---
 
-## REM-13-286 — Canonical Record survival after Application disappearance
+## REM-13-286 — Provisional disappearance continuity
 
 **Source**  
 Section 123 provisionally assumes this Relay v0.1 Application decision.
