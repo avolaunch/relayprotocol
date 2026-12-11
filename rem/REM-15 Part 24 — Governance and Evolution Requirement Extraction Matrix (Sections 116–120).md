@@ -50,7 +50,7 @@ Governance invariant; Stewardship Body; Identity; Repository; ownership; prohibi
 Section 117 defines the associated governance and evolution requirement.
 
 **Requirement**  
-No implementation **MUST** become the specification merely through popularity.
+An implementation **MUST NOT** become the specification merely through popularity.
 
 **Classification**  
 Governance invariant; implementation; specification; popularity.
@@ -63,7 +63,7 @@ Governance invariant; implementation; specification; popularity.
 Section 117 defines the associated governance and evolution requirement.
 
 **Requirement**  
-No single Provider or Application **MUST** receive unilateral protocol authority.
+A single Provider or Application **MUST NOT** receive unilateral protocol authority.
 
 **Classification**  
 Governance invariant; Provider; Application; protocol authority; prohibition.
