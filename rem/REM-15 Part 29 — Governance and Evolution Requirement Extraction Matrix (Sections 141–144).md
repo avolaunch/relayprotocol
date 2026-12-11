@@ -310,10 +310,10 @@ Core governance principle; individual authority; identity; record; relationship;
 Section 144 defines the associated governance and evolution requirement.
 
 **Requirement**  
-The next editorial stage **SHOULD** consolidate the fifteen working drafts into one coherent specification, remove duplication and identify unresolved decisions that must be settled before reference implementation begins.
+**Non-normative Editorial Direction:** the next stage should consolidate the fifteen working drafts into one coherent specification, remove duplication and identify unresolved decisions that must be settled before reference implementation begins.
 
 **Classification**  
-Editorial process; consolidation; de-duplication; unresolved decision; reference implementation; recommendation.
+Non-normative; editorial process; consolidation; de-duplication; unresolved decision; reference implementation.
 
 ---
 
