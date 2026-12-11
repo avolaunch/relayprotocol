@@ -73,9 +73,9 @@ Section 144's core governance principle is extracted as `REM-15-304`. Its closin
 
 The series contains:
 
-- 260 normative entries, including 19 explicitly provisional Relay v0.1 decisions;
-- 45 explicitly non-normative entries, including 17 unresolved questions;
-- 28 other explicitly non-normative examples, factors or scenarios;
+- 259 normative entries, including 19 explicitly provisional Relay v0.1 decisions;
+- 46 explicitly non-normative entries, including 17 unresolved questions;
+- 29 other explicitly non-normative examples, factors, scenarios or editorial directions;
 - fifteen individually extracted Governance Invariants; and
 - one non-provisional core governance principle.
 
@@ -94,12 +94,13 @@ The cross-file review identified:
 
 The requirement meanings, identifiers, source references and classifications were distinct. The defects were editorial rather than substantive.
 
-They were remediated in four tightly scoped commits:
+They were remediated in five tightly scoped commits:
 
 - `dd4db51d6b8709a2729cce30104ac3a42da7291e` — made both negative invariants explicit **MUST NOT** statements;
 - `c85fd09487dbc6f9b2f63794b76a65d90032a973` — disambiguated the replaceability invariant title; and
 - `8ed5552ec5285e18213004fcafaa9f3d10666d6d` — disambiguated two provisional-decision titles; and
-- `97403f9b1f722fe67846d5da0c0ea3969d12165e` — made all Section 143 decisions retain the established provisional marker and explicit operative modal.
+- `97403f9b1f722fe67846d5da0c0ea3969d12165e` — made all Section 143 decisions retain the established provisional marker and explicit operative modal; and
+- `96cddfabf53f08eb2c7ab9cf61d976ba61f81899` — restored the Section 144 consolidation handoff to explicit non-normative editorial status.
 
 Post-remediation verification confirms no identifier gap, duplicate identifier, duplicate title, duplicate requirement text, incomplete entry or missing operative modal remains.
 
@@ -170,8 +171,8 @@ All nineteen Section 143 decisions remain visibly marked **Provisional — Relay
 | REM-15-001–305 continuous and unique | Pass |
 | Source, Requirement and Classification fields complete | Pass |
 | Duplicate identifiers, titles and statements absent | Pass |
-| Operative modal present in all 260 normative entries | Pass |
-| Forty-five non-normative entries explicitly marked | Pass |
+| Operative modal present in all 259 normative entries | Pass |
+| Forty-six non-normative entries explicitly marked | Pass |
 | Seventeen open questions unresolved | Pass |
 | Fifteen Governance Invariants independently traceable | Pass |
 | Nineteen provisional decisions explicitly marked | Pass |
