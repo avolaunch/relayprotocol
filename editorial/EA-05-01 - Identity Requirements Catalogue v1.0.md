@@ -2454,66 +2454,6 @@ REM-01 — IREM-0066
 
 ---
 
-## REL-ID-108
-
-### Title
-Conditional Repository Export
-
-**Level:** Behavioural
-
-**Normative Keyword:** **SHOULD**
-
-### Statement
-Where legally permissible, a provider **SHOULD** allow repository export.
-
-### Source
-REM-01 — IREM-0062
-
-### Related Invariants
-- CI-03
-
----
-
-## REL-ID-109
-
-### Title
-Conditional Provider Migration Assistance
-
-**Level:** Behavioural
-
-**Normative Keyword:** **SHOULD**
-
-### Statement
-Where legally permissible, a provider **SHOULD** allow migration to another provider.
-
-### Source
-REM-01 — IREM-0062
-
-### Related Invariants
-- CI-03
-
----
-
-## REL-ID-110
-
-### Title
-Lawful Record Retrieval
-
-**Level:** Behavioural
-
-**Normative Keyword:** **SHOULD**
-
-### Statement
-Where legally permissible, a provider **SHOULD** allow retrieval of lawful records.
-
-### Source
-REM-01 — IREM-0067
-
-### Related Invariants
-- CI-03
-
----
-
 ## REL-ID-100
 
 ### Title
@@ -2724,6 +2664,67 @@ REM-01 — IREM-0070
 # Editorial Review Notes
 
 The purpose of this part is not to redefine protocol behaviour but to establish the minimum evidence required for an implementation to claim conformance with the Identity specification. It separates mandatory requirements from provisional functionality and provides the bridge between the normative catalogue and the future conformance test suite.
+
+
+## REL-ID-108
+
+### Title
+Conditional Repository Export
+
+**Level:** Behavioural
+
+**Normative Keyword:** **SHOULD**
+
+### Statement
+Where legally permissible, a provider **SHOULD** allow repository export.
+
+### Source
+REM-01 — IREM-0062
+
+### Related Invariants
+- CI-03
+
+---
+
+## REL-ID-109
+
+### Title
+Conditional Provider Migration Assistance
+
+**Level:** Behavioural
+
+**Normative Keyword:** **SHOULD**
+
+### Statement
+Where legally permissible, a provider **SHOULD** allow migration to another provider.
+
+### Source
+REM-01 — IREM-0062
+
+### Related Invariants
+- CI-03
+
+---
+
+## REL-ID-110
+
+### Title
+Lawful Record Retrieval
+
+**Level:** Behavioural
+
+**Normative Keyword:** **SHOULD**
+
+### Statement
+Where legally permissible, a provider **SHOULD** allow retrieval of lawful records.
+
+### Source
+REM-01 — IREM-0067
+
+### Related Invariants
+- CI-03
+
+---
 
 
 # EA-05-01 — Identity Requirements Catalogue
