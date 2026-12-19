@@ -1,5 +1,5 @@
 # REM-02 — Repository Requirement Extraction Matrix
-## Part 5 — Provenance, Blobs & Record Classification (Sections 16–19)
+## Part 5 — Provenance, Blobs, Access Classification & Encryption (Sections 16–19)
 
 **Editorial Programme:** EA-05 — Normative Requirements Audit  
 **Subsystem:** Repository  
@@ -11,9 +11,9 @@
 
 # Purpose
 
-This extraction matrix captures every editorial requirement contained within **Sections 16–19** of the Repository Model.
+This extraction matrix captures the historical extraction entries for **Sections 16–19** of the Repository Model. Section 19 encryption requirements omitted from this historical draft are added in the remediation addendum.
 
-These sections define repository provenance, binary object management (Blobs), content addressing and record classification. Together they establish how repositories preserve evidence of origin, support non-structured content and distinguish different categories of repository records while maintaining portability and long-term verifiability.
+Sections 16–19 cover provenance, Blobs and their content-derived identities, public/restricted/private access classification, and encryption. The rows below are corrected to match the source section structure; omitted Section 19 encryption requirements are recorded in the REM-02 remediation addendum.
 
 ---
 
@@ -34,16 +34,16 @@ These sections define repository provenance, binary object management (Blobs), c
 | **RREM-0113** | 17. Blob | Blob references remain valid after provider migration. | Behavioural | MUST | REL-ID-070 | CI-03 | Migration continuity. |
 | **RREM-0114** | 17. Blob | Blob references remain valid after repository export. | Behavioural | MUST | — | CI-03 | Export portability. |
 | **RREM-0115** | 17. Blob | Blob lifecycle is managed independently from repository implementation details. | Architectural | MUST | — | CI-03 | Protocol abstraction. |
-| **RREM-0116** | 18. Content Addressing | Content-addressed objects are identified by their content-derived identity. | Architectural | MUST | — | CI-08 | Defines content addressing. |
-| **RREM-0117** | 18. Content Addressing | Content-derived identities are deterministic for identical content. | Behavioural | MUST | — | CI-08 | Repeatable addressing. |
-| **RREM-0118** | 18. Content Addressing | Content addressing supports integrity verification. | Behavioural | MUST | REL-ID-065 | CI-08 | Cryptographic verification. |
-| **RREM-0119** | 18. Content Addressing | Content addressing remains implementation-independent. | Architectural | MUST | — | CI-03 | Provider neutrality. |
-| **RREM-0120** | 19. Record Classification | Repository records are classified according to protocol-defined categories. | Architectural | MUST | — | CI-08 | Classification framework. |
-| **RREM-0121** | 19. Record Classification | Record classification remains independent of application implementation. | Architectural | MUST | — | CI-03 | Stable semantics. |
-| **RREM-0122** | 19. Record Classification | Unknown record classifications are preserved during migration. | Behavioural | MUST | REL-ID-070 | CI-03 | Forward compatibility. |
-| **RREM-0123** | 19. Record Classification | Unknown record classifications are preserved during export. | Behavioural | MUST | — | CI-03 | Export fidelity. |
-| **RREM-0124** | 19. Record Classification | Record classification does not alter repository ownership or authority. | Constitutional | MUST NOT | REL-ID-034 | CI-02 | Classification is descriptive, not authoritative. |
-| **RREM-0125** | 19. Record Classification | Record classifications may be extended without altering protocol semantics. | Architectural | MAY | — | CI-08 | Extensibility model. |
+| **RREM-0116** | 17.1 Content addressing | Where practical, a Blob’s protocol-level identity is derived from its content hash. | Behavioural | SHOULD | — | CI-08 | Preserve “where practical” and SHOULD strength. |
+| **RREM-0117** | 17.1 Content addressing | Changing Blob content creates a new Blob identity. | Behavioural | MUST | — | CI-08 | Source states that changed Blob content creates a new identity. |
+| **RREM-0118** | 17.1 Content addressing | The source uses a content hash as a Blob identity example; it does not define a separate hash-verification procedure in this subsection. | Editorial | SOURCE ACCOUNTING | — | CI-08 | Do not infer an additional validation operation from the example. |
+| **RREM-0119** | 17.2 Storage location independence | A storage URL is not a Blob’s permanent identity; a Blob may move between providers while retaining its content hash. | Architectural | MUST NOT | — | CI-03 | Keep storage location separate from Blob identity. |
+| **RREM-0120** | 18. Public, restricted and private records | Every Record has a defined access classification. | Behavioural | MUST | — | CI-08 | Direct source requirement. |
+| **RREM-0121** | 18. Public, restricted and private records | Relay v0.1 MAY support Public, Restricted and Private classifications with the access meanings described by the source. | Architectural | MAY | — | CI-08 | Preserve the v0.1 permission and the source definitions. |
+| **RREM-0122** | 18.1 Classification is not ownership | Making a Record public MUST NOT transfer ownership to applications, providers or observers. | Constitutional | MUST NOT | REL-ID-034 | CI-02 | Preserve the source’s ownership boundary. |
+| **RREM-0123** | 18.1 Classification is not ownership | Public access and legal usage rights are separate questions. | Editorial | SOURCE ACCOUNTING | — | CI-02 | Explanatory distinction; does not itself define legal rights. |
+| **RREM-0124** | 18.2 Classification changes | Changing classification affects future authorised access. | Behavioural | MUST | — | CI-08 | Direct source statement. |
+| **RREM-0125** | 18.2 Classification changes | A classification change cannot guarantee deletion of copies obtained while access was valid. | Editorial | SOURCE ACCOUNTING | — | CI-08 | Preserve the source limitation; do not imply a retroactive deletion guarantee. |
 
 ---
 
