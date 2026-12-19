@@ -1877,13 +1877,13 @@ Content Addressing
 
 **Level:** Architectural
 
-**Normative Keyword:** **MUST**
+**Normative Keyword:** **SHOULD**
 
 ### Statement
-Content-addressed repository objects **MUST** use deterministic, content-derived identities that support independent integrity verification.
+Where practical, Blob identities **SHOULD** be derived from their content using deterministic, content-addressed identifiers.
 
 ### Rationale
-Enables repeatable verification.
+Enables repeatable verification while retaining the source's practical qualification.
 
 ### Source
 REM-02 — RREM-0116 to RREM-0119
@@ -1904,10 +1904,10 @@ Record Classification
 **Normative Keyword:** **MUST**
 
 ### Statement
-Repository Records **MUST** be classified according to protocol-defined record classifications.
+Repositories **MUST** support the source-defined access classifications: Public, Restricted and Private. A Repository MAY also distinguish records that are Local Only.
 
 ### Rationale
-Provides stable semantic organisation.
+Provides stable access semantics while preserving the source's optional Local Only category.
 
 ### Source
 REM-02 — RREM-0120, RREM-0121
@@ -1920,20 +1920,20 @@ REM-02 — RREM-0120, RREM-0121
 ## REL-REP-070
 
 ### Title
-Classification Portability
+Classification Changes
 
 **Level:** Behavioural
 
 **Normative Keyword:** **MUST**
 
 ### Statement
-Unknown record classifications **MUST** be preserved during repository export and migration.
+Changing a record's classification **MUST** affect future access decisions. The change does not guarantee deletion of copies previously obtained by applications or users.
 
 ### Rationale
-Supports forward compatibility.
+Clarifies the source's stated effect and limitation of a classification change.
 
 ### Source
-REM-02 — RREM-0122, RREM-0123
+REM-02 — RREM-0124
 
 ### Related Invariants
 - CI-03
@@ -1943,20 +1943,20 @@ REM-02 — RREM-0122, RREM-0123
 ## REL-REP-071
 
 ### Title
-Classification Authority
+Public Classification and Ownership
 
 **Level:** Constitutional
 
 **Normative Keyword:** **MUST NOT**
 
 ### Statement
-Record classification **MUST NOT** alter repository ownership, authority or constitutional semantics.
+Making a Record Public **MUST NOT** transfer ownership of that Record to an Application, Provider or Observer.
 
 ### Rationale
-Classification describes content but does not redefine authority.
+Public access does not itself transfer ownership.
 
 ### Source
-REM-02 — RREM-0124
+REM-02 — RREM-0122
 
 ### Related Invariants
 - CI-02
@@ -1966,23 +1966,23 @@ REM-02 — RREM-0124
 ## REL-REP-072
 
 ### Title
-Classification Extensibility
+Withdrawn: Classification Extensibility
 
-**Level:** Architectural
+**Level:** Editorial — not a normative requirement
 
-**Normative Keyword:** **MAY**
+**Normative Keyword:** None
 
 ### Statement
-Protocol-compatible record classifications **MAY** be extended without altering existing protocol semantics.
+The source does not establish a requirement or permission for arbitrary extension of the classification vocabulary. This historical catalogue entry is retained only to preserve identifier history.
 
 ### Rationale
-Supports future protocol evolution.
+Prevents an unsupported claim from remaining normative.
 
 ### Source
-REM-02 — RREM-0125
+REM-02 — RREM-0125 (editorial/source-accounting row)
 
 ### Related Invariants
-- CI-08
+- None
 
 ---
 
@@ -2117,13 +2117,13 @@ Derived Record Separation
 
 **Level:** Architectural
 
-**Normative Keyword:** **MUST**
+**Normative Keyword:** **SHOULD**
 
 ### Statement
-Derived Records **MUST** remain distinguishable from canonical Repository Records.
+Derived Records **SHOULD** remain distinguishable from canonical Repository Records.
 
 ### Rationale
-Maintains constitutional authority of canonical data.
+Maintains clear identification of canonical and derived representations.
 
 ### Source
 REM-02 — RREM-0134
@@ -2140,16 +2140,16 @@ Derived Record Traceability
 
 **Level:** Behavioural
 
-**Normative Keyword:** **MUST**
+**Normative Keyword:** **MUST / SHOULD**
 
 ### Statement
-Derived Records **MUST** reference their originating canonical Records and remain independently identifiable.
+A Derived Record **SHOULD**, where possible, identify the canonical Records from which it was derived. It **MUST** identify the producing system, the time of derivation, and whether it is canonical data or a cache/derived representation.
 
 ### Rationale
-Supports provenance and auditing.
+Preserves the source's qualification for source references and its explicit provenance metadata requirements.
 
 ### Source
-REM-02 — RREM-0135, RREM-0137, RREM-0139
+REM-02 — RREM-0135, RREM-0137
 
 ### Related Invariants
 - CI-08
@@ -2159,17 +2159,17 @@ REM-02 — RREM-0135, RREM-0137, RREM-0139
 ## REL-REP-079
 
 ### Title
-Canonical Record Authority
+No Silent Promotion of Derived Data
 
 **Level:** Constitutional
 
 **Normative Keyword:** **MUST NOT**
 
 ### Statement
-Derived Records **MUST NOT** replace or redefine canonical Repository Records.
+A Repository **MUST NOT** silently treat an external inference as canonical protocol data without permission.
 
 ### Rationale
-Derived representations do not become protocol authority.
+Preserves the source's stated limit on promotion of derived or inferred information.
 
 ### Source
 REM-02 — RREM-0136
@@ -2182,23 +2182,23 @@ REM-02 — RREM-0136
 ## REL-REP-080
 
 ### Title
-Derived Record Regeneration
+Withdrawn: Derived Record Regeneration
 
-**Level:** Behavioural
+**Level:** Editorial — not a normative requirement
 
-**Normative Keyword:** **MAY**
+**Normative Keyword:** None
 
 ### Statement
-Derived Records **MAY** be regenerated provided that canonical Repository Records remain unchanged.
+The source does not establish a regeneration permission as a protocol requirement. This historical catalogue entry is retained only to preserve identifier history.
 
 ### Rationale
-Supports deterministic regeneration.
+Prevents an unsupported claim from remaining normative.
 
 ### Source
-REM-02 — RREM-0138
+REM-02 — RREM-0138 (editorial/source-accounting row)
 
 ### Related Invariants
-- CI-08
+- None
 
 ---
 
@@ -2228,24 +2228,23 @@ REM-02 — RREM-0140, RREM-0141
 ## REL-REP-082
 
 ### Title
-External Reference Independence
+Withdrawn: External Reference Independence
 
-**Level:** Constitutional
+**Level:** Editorial — not a normative requirement
 
-**Normative Keyword:** **MUST NOT**
+**Normative Keyword:** None
 
 ### Statement
-Repository integrity **MUST NOT** depend upon the continued availability of externally referenced resources.
+The source does not establish this integrity guarantee from the continued availability or failure of external resources. This historical catalogue entry is retained only to preserve identifier history.
 
 ### Rationale
-Repository validity is independent of external systems.
+Prevents an unsupported claim from remaining normative.
 
 ### Source
-REM-02 — RREM-0142, RREM-0144
+REM-02 — RREM-0142, RREM-0144 (editorial/source-accounting rows)
 
 ### Related Invariants
-- CI-03
-- CI-08
+- None
 
 ---
 
@@ -2256,13 +2255,13 @@ External Reference Metadata
 
 **Level:** Behavioural
 
-**Normative Keyword:** **MUST**
+**Normative Keyword:** **MUST / MAY / SHOULD NOT**
 
 ### Statement
-External references **MUST** remain explicitly identifiable, and associated metadata **MUST** be preserved during Repository export and migration. Integrity metadata **MAY** be included where supported.
+External references **MUST** use stable protocol identifiers where available; content hashes **MAY** be recorded where supported; optional contextual metadata MAY include the URI, recording time and relationship. During migration, a Repository **SHOULD NOT** rely solely on a temporary provider URL to retrieve an external resource.
 
 ### Rationale
-Preserves portability while enabling optional verification.
+Distinguishes required identification from optional verification metadata and preserves the migration caution.
 
 ### Source
 REM-02 — RREM-0143, RREM-0145, RREM-0146, RREM-0147
