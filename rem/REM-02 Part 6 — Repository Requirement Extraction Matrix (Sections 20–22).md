@@ -56,11 +56,12 @@ These sections define how repository data achieves interoperability through sche
 
 | Type | Count |
 |------|------:|
-| Constitutional | 4 |
-| Architectural | 6 |
-| Behavioural | 11 |
+| Constitutional | 3 |
+| Architectural | 5 |
+| Behavioural | 10 |
 | Compliance | 0 |
-| **Total** | **22** |
+| Editorial | 4 |
+| **Total rows** | **22** |
 
 ---
 
