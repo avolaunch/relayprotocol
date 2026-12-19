@@ -58,9 +58,10 @@ Sections 16–19 cover provenance, Blobs and their content-derived identities, p
 | Type | Count |
 |------|------:|
 | Constitutional | 2 |
-| Architectural | 8 |
+| Architectural | 5 |
 | Behavioural | 13 |
 | Compliance | 0 |
+| Editorial | 3 |
 
 ---
 
