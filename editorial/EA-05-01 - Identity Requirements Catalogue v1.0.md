@@ -2367,7 +2367,7 @@ Moderation Separation
 Implementations **MUST** distinguish protocol identity state from application moderation decisions.
 
 ### Source
-REM-01 — IREM-0062
+REM-01 — IREM-0068
 
 ### Related Invariants
 - CI-03
@@ -2397,14 +2397,14 @@ REM-01 — IREM-0063
 ## REL-ID-097
 
 ### Title
-Repository Export
+Identity Metadata Export
 
 **Level:** Behavioural
 
-**Normative Keyword:** **SHOULD**
+**Normative Keyword:** **MUST**
 
 ### Statement
-Providers **SHOULD** permit repository export where legally permissible.
+A compliant Relay v0.1 implementation **MUST** support export of identity metadata.
 
 ### Source
 REM-01 — IREM-0064
@@ -2417,14 +2417,14 @@ REM-01 — IREM-0064
 ## REL-ID-098
 
 ### Title
-Migration Support
+Provider Migration Support
 
 **Level:** Behavioural
 
-**Normative Keyword:** **SHOULD**
+**Normative Keyword:** **MUST**
 
 ### Statement
-Providers **SHOULD** support identity migration where legally permissible.
+A compliant Relay v0.1 implementation **MUST** support provider migration.
 
 ### Source
 REM-01 — IREM-0065
@@ -2451,6 +2451,66 @@ REM-01 — IREM-0066
 
 ### Related Invariants
 - CI-02
+
+---
+
+## REL-ID-108
+
+### Title
+Conditional Repository Export
+
+**Level:** Behavioural
+
+**Normative Keyword:** **SHOULD**
+
+### Statement
+Where legally permissible, a provider **SHOULD** allow repository export.
+
+### Source
+REM-01 — IREM-0062
+
+### Related Invariants
+- CI-03
+
+---
+
+## REL-ID-109
+
+### Title
+Conditional Provider Migration Assistance
+
+**Level:** Behavioural
+
+**Normative Keyword:** **SHOULD**
+
+### Statement
+Where legally permissible, a provider **SHOULD** allow migration to another provider.
+
+### Source
+REM-01 — IREM-0062
+
+### Related Invariants
+- CI-03
+
+---
+
+## REL-ID-110
+
+### Title
+Lawful Record Retrieval
+
+**Level:** Behavioural
+
+**Normative Keyword:** **SHOULD**
+
+### Statement
+Where legally permissible, a provider **SHOULD** allow retrieval of lawful records.
+
+### Source
+REM-01 — IREM-0067
+
+### Related Invariants
+- CI-03
 
 ---
 
@@ -2717,7 +2777,7 @@ No new protocol behaviour is introduced during consolidation.
 | Category | Summary |
 |---|---|
 | Parts | 10 normative sections |
-| Requirement IDs | REL-ID-001 through REL-ID-107 |
+| Requirement IDs | REL-ID-001 through REL-ID-110 |
 | Editorial Source | REM-01 |
 | Normative Language | RFC 2119 / RFC 8174 keywords |
 | Scope | Identity subsystem |
