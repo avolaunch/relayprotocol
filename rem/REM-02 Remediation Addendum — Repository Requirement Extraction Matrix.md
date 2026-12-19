@@ -126,11 +126,11 @@ The source’s operation list is retained as a single minimum capability set in 
 | Valid Commit points to previous canonical Commit, except initial Commit | `RREM-0083`, `RREM-0086`, `RREM-0090` |
 | Application creation/display does not make the application canonical owner | `RREM-0002`, `RREM-0004`, `RREM-0018`, `RREM-0203`, `RREM-0207` |
 | Unknown valid Collections survive export and migration | `RREM-0055`, `RREM-0056`, `RREM-0162` |
-| Update does not erase prior-version evidence | `RREM-0063)–`RREM-0068`, `RREM-0071)–`RREM-0080` |
+| Update does not erase prior-version evidence | `RREM-0063`–`RREM-0068`, `RREM-0071`–`RREM-0080` |
 | Deleted Blob is not available merely because its hash remains in history | `RREM-0272` |
 | Cache or index does not become canonical Repository | `RREM-0019`, `RREM-0178)–`RREM-0185` |
 | Migration is not complete until receiving Repository is verified and discoverable | `RREM-0154`, `RREM-0167`, `RREM-0273`, `RREM-0276` |
-| Conflicting Repository Heads are not both presented as canonical | `RREM-0171)–`RREM-0176`, `RREM-0278)–`RREM-0280` |
+| Conflicting Repository Heads are not both presented as canonical | `RREM-0171`–`RREM-0176`, `RREM-0278`–`RREM-0280` |
 | Provider-specific internal identifiers do not replace protocol identifiers | `RREM-0030`, `RREM-0041)–`RREM-0047`, `RREM-0057)–`RREM-0060` |
 
 ## 2.5 Section 37 — Core principle and hand-off
