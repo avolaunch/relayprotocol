@@ -58,67 +58,67 @@ The source uses “owner” in the model’s constitutional sense. This entry do
 
 ---
 
-## REM-01 / IREM-0064 — Required v0.1 identity operations
+## REM-01 / IREM-0064 — Identity metadata export
 
 **Source**  
-Section 17: “A compliant Relay v0.1 implementation must support” identity creation, resolution, current Identity Document reading and verification, service-location updates, key and handle operations, recovery initiation and completion, identity-metadata export and provider migration.
+Section 17: “Export identity metadata.”
 
 **Requirement**  
-A compliant Relay v0.1 implementation MUST support the listed identity operations: create and resolve an identity; read and verify its current Identity Document; update service locations; add, revoke and rotate keys; add, remove and verify handles; initiate and complete recovery; export identity metadata; and migrate providers.
+A compliant Relay v0.1 implementation MUST support export of identity metadata.
 
 **Classification**  
-v0.1 implementation capability; interoperability; lifecycle.
+Portability; identity export.
 
 **Notes**  
-This is an aggregate minimum-operation list. Detailed behaviour is addressed by the corresponding source entries elsewhere in REM-01. Do not infer support for identity transfer or permanent termination from this list.
+Section 16 separately says that, where legally permissible, a provider SHOULD allow repository export. Keep that conditional provider obligation distinct from this required implementation operation.
 
 ---
 
-## REM-01 / IREM-0065 — Identity transfer and permanent termination remain provisional
+## REM-01 / IREM-0065 — Provider migration support
 
 **Source**  
-Section 17: “Identity transfer and permanent termination may remain provisional until their security models are more fully defined.”
+Section 17: “Migrate provider.”
 
 **Requirement**  
-Identity transfer and permanent termination MAY remain provisional until their security models are more fully defined.
+A compliant Relay v0.1 implementation MUST support provider migration.
 
 **Classification**  
-Provisional v0.1 scope; open security design.
+Provider independence; portability; v0.1 operation.
 
 **Notes**  
-The source does not mandate implementation of these operations in v0.1. Preserve the conditional “may remain provisional.”
+The operation’s detailed continuity conditions are specified in earlier source entries. This entry records its inclusion in the required v0.1 operation set.
 
 ---
 
-## REM-01 / IREM-0066 — Identity invariants
+## REM-01 / IREM-0066 — Recovery information access
 
 **Source**  
-Section 18 lists invariants concerning handle, provider and key changes; application and provider authority; historical attribution; handle reassignment; recovery continuity; provider suspension; and the distinction between high-authority identity operations and ordinary application actions.
+Section 16: “Where legally permissible, the provider should allow” access to recovery information.
 
 **Requirement**  
-The Section 18 invariants restate controlling identity constraints and MUST remain true across compliant identity operations.
+Where legally permissible, a provider SHOULD allow access to recovery information.
 
 **Classification**  
-Invariant summary; continuity; authority separation.
+Provider obligations; recovery; portability.
 
 **Notes**  
-These invariants largely restate requirements extracted from earlier source sections. They are retained here for traceability and are not automatically treated as additional behaviours or as permission to strengthen the earlier source wording. Each invariant must be cross-checked against its underlying source entry during review.
+The legal-permissibility qualification and SHOULD strength are preserved.
 
 ---
 
-## REM-01 / IREM-0067 — Open identity design questions
+## REM-01 / IREM-0067 — Retrieval of lawful records
 
 **Source**  
-Section 20 lists unresolved questions about identifier format, Identity Document discovery, recovery authority, provider disappearance, handle conflicts, organisational control and identity transfer.
+Section 16: “Where legally permissible, the provider should allow” retrieval of lawful records.
 
 **Requirement**  
-**Non-normative open design issues.** The listed identity questions remain unresolved and are not requirements to select a particular identifier, discovery, recovery, conflict-resolution, multi-controller or transfer design.
+Where legally permissible, a provider SHOULD allow retrieval of lawful records.
 
 **Classification**  
-Open design issues; non-normative.
+Provider obligations; record access; legal qualification.
 
 **Notes**  
-These questions must remain visible as unresolved. They must not be converted into mandatory design decisions by catalogue generation.
+The source does not define the meaning of “lawful records” here. Preserve the qualification and avoid adding a broader access right.
 
 ---
 
@@ -156,4 +156,4 @@ The source uses SHOULD. The sample identifier, handle, provider and applications
 
 ## Coverage note
 
-This part accounts for source Sections 16–20. The Section 18 invariants are explicitly treated as a summary and cross-reference set; the open questions in Section 20 remain non-normative; the compliance scenario retains its SHOULD strength.
+This part accounts for source Sections 16–20. Section 17 also lists the required v0.1 operations for identity creation and resolution; current-document reading and verification; service-location updates; key addition, revocation and rotation; handle addition, removal and verification; recovery initiation and completion; identity-metadata export; and provider migration. Detailed operations are accounted for in their corresponding source entries across REM-01, with export and migration identified above. Section 18 repeats invariants already captured by the underlying entries and must be cross-checked without promoting duplicates. Section 20’s questions about identifier format, discovery, recovery authority, provider disappearance, handle conflicts, organisational control and transfer remain open and non-normative. The compliance scenario retains its SHOULD strength.
