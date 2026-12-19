@@ -29,20 +29,20 @@ These sections define how repository data achieves interoperability through sche
 | **RREM-0131** | 20. Schemas | Unknown schemas are preserved during repository export. | Behavioural | MUST | — | CI-03 | Export fidelity. |
 | **RREM-0132** | 20. Schemas | Schema evolution preserves compatibility according to protocol rules. | Behavioural | SHOULD | — | CI-08 | Controlled schema evolution. |
 | **RREM-0133** | 20. Schemas | Schema validation remains implementation-independent. | Architectural | MUST | — | CI-03 | Consistent validation behaviour. |
-| **RREM-0134** | 21. Derived Records | Derived Records are distinguishable from canonical Records. | Architectural | MUST | — | CI-08 | Separation of derived and canonical data. |
-| **RREM-0135** | 21. Derived Records | Derived Records reference their originating canonical Records. | Behavioural | MUST | — | CI-08 | Provenance chain. |
-| **RREM-0136** | 21. Derived Records | Derived Records do not replace canonical Records. | Constitutional | MUST NOT | — | CI-08 | Canonical authority preserved. |
-| **RREM-0137** | 21. Derived Records | Derived Records remain independently identifiable. | Behavioural | MUST | — | CI-08 | Stable identification. |
-| **RREM-0138** | 21. Derived Records | Derived Records may be regenerated without altering canonical Records. | Behavioural | MAY | — | CI-08 | Supports deterministic regeneration. |
-| **RREM-0139** | 21. Derived Records | Derived Record generation is traceable to source Records. | Behavioural | MUST | — | CI-08 | Auditability. |
+| **RREM-0134** | 21. Canonical and derived records | The Repository SHOULD distinguish canonical Records from derived Records. | Architectural | SHOULD | — | CI-08 | Preserve the source’s SHOULD strength. |
+| **RREM-0135** | 21. Canonical and derived records | Derived Records MUST identify their source Records where possible. | Behavioural | MUST | — | CI-08 | Preserve the source’s “where possible” qualification. |
+| **RREM-0136** | 21. Canonical and derived records | An application MUST NOT silently promote an external inference into the person’s canonical Repository without permission. | Constitutional | MUST NOT | — | CI-08 | Preserve the source’s “silently” and permission conditions. |
+| **RREM-0137** | 21. Canonical and derived records | Derived Records MUST identify the producing system, derivation time, and whether they are canonical or cached. | Behavioural | MUST | — | CI-08 | Captures the source’s additional provenance fields. |
+| **RREM-0138** | 21. Canonical and derived records | The source gives examples of derived records but does not define a general regeneration permission. | Editorial | SOURCE ACCOUNTING | — | CI-08 | Do not promote regeneration into a protocol permission. |
+| **RREM-0139** | 21. Canonical and derived records | The source-record traceability statement is already captured by RREM-0135; this row is retained as a historical duplicate cross-reference. | Editorial | SOURCE ACCOUNTING | — | CI-08 | No second independent obligation is created. |
 | **RREM-0140** | 22. External References | Repository Records may reference external resources. | Architectural | MAY | — | CI-03 | Supports external integration. |
 | **RREM-0141** | 22. External References | External references remain distinct from repository-managed content. | Constitutional | MUST | — | CI-03 | Ownership boundary. |
-| **RREM-0142** | 22. External References | Repository integrity does not depend upon continued availability of external resources. | Constitutional | MUST NOT | — | CI-03 | Repository autonomy. |
-| **RREM-0143** | 22. External References | External references are explicitly identifiable. | Behavioural | MUST | — | CI-08 | Distinguishes internal from external content. |
-| **RREM-0144** | 22. External References | Broken external references do not invalidate repository integrity. | Behavioural | MUST NOT | — | CI-08 | Integrity independent of external systems. |
-| **RREM-0145** | 22. External References | External references may include integrity metadata where supported. | Behavioural | MAY | — | CI-08 | Optional verification enhancement. |
-| **RREM-0146** | 22. External References | Repository export preserves external reference metadata. | Behavioural | MUST | — | CI-03 | Export completeness. |
-| **RREM-0147** | 22. External References | Repository migration preserves external reference metadata. | Behavioural | MUST | REL-ID-070 | CI-03 | Migration fidelity. |
+| **RREM-0142** | 22. External references | The Repository cannot guarantee that externally controlled Records remain available. | Editorial | SOURCE LIMITATION | — | CI-03 | Preserve the availability limitation without inferring an integrity rule. |
+| **RREM-0143** | 22. External references | External references MUST use stable protocol-level identifiers where available. | Behavioural | MUST | — | CI-08 | Direct source requirement. |
+| **RREM-0144** | 22. External references | The source does not define the integrity consequence of a broken external reference. | Editorial | SOURCE ACCOUNTING | — | CI-08 | Do not infer an integrity rule from the availability statement. |
+| **RREM-0145** | 22. External references | A Record MAY retain an external content hash as reference metadata. | Behavioural | MAY | — | CI-08 | A content hash is among the optional retained items. |
+| **RREM-0146** | 22. External references | A Record MAY retain its external URI, limited quoted context, timestamp, and relationship type. | Behavioural | MAY | — | CI-03 | Preserve the source’s optional retention list. |
+| **RREM-0147** | 22. External references | A Record SHOULD NOT rely solely on a temporary provider URL for an external reference. | Behavioural | SHOULD NOT | REL-ID-070 | CI-03 | Preserve the source’s SHOULD strength. |
 
 ---
 
