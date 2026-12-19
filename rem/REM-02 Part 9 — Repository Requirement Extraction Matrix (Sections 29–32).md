@@ -21,11 +21,11 @@ These sections define repository deletion semantics, provider obligations, appli
 
 | RREM ID | Repository Section | Requirement Summary | Requirement Type | Normative Intent | Related Identity Requirements | Related Invariants | Editorial Notes |
 |----------|--------------------|---------------------|------------------|------------------|-------------------------------|-------------------|-----------------|
-| **RREM-0193** | 29. Repository Deletion | Repository deletion follows protocol-defined lifecycle rules. | Constitutional | MUST | — | CI-08 | Deletion is a protocol event. |
-| **RREM-0194** | 29. Repository Deletion | Repository deletion preserves historical auditability where required by the protocol. | Behavioural | MUST | — | CI-08 | History is not silently erased. |
-| **RREM-0195** | 29. Repository Deletion | Repository deletion is distinguishable from temporary unavailability. | Behavioural | MUST | REL-ID-100 | CI-03 | Operational state separation. |
-| **RREM-0196** | 29. Repository Deletion | Repository deletion does not alter historical repository identifiers. | Behavioural | MUST NOT | REL-ID-092 | CI-05 | Identifier continuity. |
-| **RREM-0197** | 29. Repository Deletion | Repository deletion events are independently verifiable. | Behavioural | MUST | REL-ID-065 | CI-08 | Verifiable lifecycle transitions. |
+| **RREM-0193** | 29. Repository Deletion | Repository deletion is a high-authority operation. | Constitutional | MUST | — | CI-08 | Direct source statement. |
+| **RREM-0194** | 29. Repository Deletion | Deletion may affect canonical Records, Blobs, Commit availability, applications, relationships, external references and credentials. | Editorial | SOURCE ACCOUNTING | — | CI-08 | This is the source’s impact list, not a separate retention rule. |
+| **RREM-0195** | 29. Repository Deletion | Deactivation, archival, erasure and Identity termination MUST NOT be represented as interchangeable operations. | Behavioural | MUST NOT | REL-ID-100 | CI-03 | Preserve the source’s named lifecycle distinctions. |
+| **RREM-0196** | 29. Repository Deletion | Relay v0.1 SHOULD require a verified export or explicit waiver before a managed provider completes destructive Repository erasure. | Behavioural | SHOULD | — | CI-08 | Restore the source’s conditional safeguard and SHOULD strength. |
+| **RREM-0197** | 29. Repository Deletion | The source distinguishes deactivation (no new commits; records remain available), archival (read-only), erasure (permanent removal where technically and legally possible) and Identity termination (retirement of the associated Identity). | Editorial | SOURCE ACCOUNTING | — | CI-08 | Lifecycle definitions; avoid inventing independent verification rules. |
 | **RREM-0198** | 30. Provider Obligations | Providers implement the mandatory repository behaviours defined by the protocol. | Compliance | MUST | REL-ID-078 | CI-03 | Defines provider compliance. |
 | **RREM-0199** | 30. Provider Obligations | Providers preserve canonical repository content. | Behavioural | MUST | — | CI-08 | Canonical state preservation. |
 | **RREM-0200** | 30. Provider Obligations | Providers preserve repository integrity. | Behavioural | MUST | REL-ID-065 | CI-08 | Integrity responsibility. |
@@ -35,7 +35,7 @@ These sections define repository deletion semantics, provider obligations, appli
 | **RREM-0204** | 31. Application Obligations | Applications interact with repositories through protocol-defined behaviour. | Compliance | MUST | REL-ID-003 | CI-03 | Application interoperability. |
 | **RREM-0205** | 31. Application Obligations | Applications distinguish canonical repository content from locally derived data. | Behavioural | MUST | — | CI-08 | Canonical separation. |
 | **RREM-0206** | 31. Application Obligations | Applications preserve protocol identifiers when interacting with repositories. | Behavioural | MUST | REL-ID-009 | CI-05 | Stable identity references. |
-| **RREM-0207** | 31. Application Obligations | Applications do not redefine repository semantics. | Constitutional | MUST NOT | — | CI-03 | Protocol authority retained. |
+| **RREM-0207** | 31. Application Obligations | An application MUST NOT require a person to surrender their Repository Identifier as a condition of use. | Constitutional | MUST NOT | — | CI-03 | Restore the specific source prohibition. |
 | **RREM-0208** | 32. Required Operations | Compliant repositories support the protocol-defined minimum operation set. | Compliance | MUST | — | CI-03 | Minimum capability baseline. |
 | **RREM-0209** | 32. Required Operations | Required operations behave consistently across compliant implementations. | Compliance | MUST | REL-ID-078 | CI-03 | Cross-implementation consistency. |
 | **RREM-0210** | 32. Required Operations | Required operations preserve repository integrity. | Behavioural | MUST | REL-ID-065 | CI-08 | Integrity preserved during operations. |
