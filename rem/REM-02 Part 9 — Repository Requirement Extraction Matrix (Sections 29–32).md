@@ -58,9 +58,10 @@ These sections define repository deletion semantics, provider obligations, appli
 |------|------:|
 | Constitutional | 3 |
 | Architectural | 2 |
-| Behavioural | 12 |
-| Compliance | 5 |
-| **Total** | **22** |
+| Behavioural | 11 |
+| Compliance | 4 |
+| Editorial | 2 |
+| **Total rows** | **22** |
 
 ---
 
