@@ -77,21 +77,21 @@ EA-05 is being executed subsystem by subsystem. Requirement Extraction Matrices 
 
 | REM | Source Model | Repository State | Status |
 |---|---|---|---|
-| REM-01 | `01-identity-model.md` | No standalone REM-01 extraction files present | **Legacy – regeneration pending** |
-| REM-02 | `02-repository-model.md` | No standalone REM-02 extraction files present | **Legacy – regeneration pending** |
-| REM-03 | `03-record-model.md` | Parts 1–10 present; `REM-03-001`–`REM-03-483` | **Complete and verified** |
-| REM-04 | `04-application-and-permission-model.md` | Parts 1–15 present; `REM-04-001`–`REM-04-831` | **Complete and verified** |
-| REM-05 | `05-relationship-model.md` | Parts 1–12 present; `REM-05-001`–`REM-05-673` | **Complete and verified** |
-| REM-06 | `06-migration-and-portability-model.md` | No REM-06 files present | Not started |
-| REM-07 | `07-commit-and-verification-model.md` | No REM-07 files present | Not started |
-| REM-08 | `08-discovery-and-resolution-model.md` | No REM-08 files present | Not started |
-| REM-09 | `09-schema-and-interoperability-model.md` | No REM-09 files present | Not started |
-| REM-10 | `10-event-and-synchronisation-model.md` | No REM-10 files present | Not started |
-| REM-11 | `11-ecosystem-roles.md` | No REM-11 files present | Not started |
-| REM-12 | `12-provider-compliance-model.md` | No REM-12 files present | Not started |
-| REM-13 | `13-application-and-client-compliance-model.md` | No REM-13 files present | Not started |
-| REM-14 | `14-conformance-testing-model.md` | No REM-14 files present | Not started |
-| REM-15 | `15-governance-and-evolution-model.md` | No REM-15 files present | Not started |
+| REM-01 | `01-identity-model.md` | Parts 1–5; `IREM-0001`–`IREM-0070` | **Complete and verified** |
+| REM-02 | `02-repository-model.md` | Parts 1–10; `RREM-0001`–`RREM-0232`, plus remediation addendum through `RREM-0282` | **Complete and verified** |
+| REM-03 | `03-record-model.md` | Complete; verified | **Complete and verified** |
+| REM-04 | `04-application-and-permission-model.md` | Complete; verified | **Complete and verified** |
+| REM-05 | `05-relationship-model.md` | Complete; verified | **Complete and verified** |
+| REM-06 | `06-migration-and-portability-model.md` | Complete; verified | **Complete and verified** |
+| REM-07 | `07-commit-and-verification-model.md` | Complete; verified | **Complete and verified** |
+| REM-08 | `08-discovery-and-resolution-model.md` | Complete; verified | **Complete and verified** |
+| REM-09 | `09-schema-and-interoperability-model.md` | Complete; verified | **Complete and verified** |
+| REM-10 | `10-event-and-synchronisation-model.md` | Complete; verified | **Complete and verified** |
+| REM-11 | `11-ecosystem-roles-model.md` | Complete; verified | **Complete and verified** |
+| REM-12 | `12-provider-compliance-model.md` | Complete; verified | **Complete and verified** |
+| REM-13 | `13-application-and-client-compliance-model.md` | Complete; verified | **Complete and verified** |
+| REM-14 | `14-conformance-testing-model.md` | Complete; verified | **Complete and verified** |
+| REM-15 | `15-governance-and-evolution-model.md` | Complete; verified | **Complete and verified** |
 
 ### REM-03 — Record extraction files
 
@@ -140,8 +140,8 @@ The extraction was subsequently reviewed and remediated. Its special-status acco
 
 | Extraction | Review / Verification | Status |
 |---|---|---|
-| REM-01 | No standalone review present | Legacy – regeneration pending |
-| REM-02 | No standalone review present | Legacy – regeneration pending |
+| REM-01 | `REM-01R-01` review + `REM-01R-02` remediation verification | **Verified** |
+| REM-02 | `REM-02R-01` review + `REM-02R-02` remediation verification | **Verified** |
 | REM-03 | `REM-03R-01` review + `REM-03R-02` remediation verification | **Verified** |
 | REM-04 | `REM-04R-01` review + `REM-04R-02` remediation verification | **Verified** |
 | REM-05 | `REM-05R-01` review + `REM-05R-02` remediation verification | **Verified** |
@@ -181,7 +181,7 @@ Committed catalogue artefacts include:
 - `editorial/EA-05-01 Part 11 - Final Consolidation.md`
 - `editorial/EA-05-01 - Identity Requirements Catalogue v1.0.md`
 
-**Catalogue status:** consolidated v1.0 catalogue present. The earlier extraction stage remains historically classified as **Legacy – regeneration pending** because no standalone REM-01 series is present.
+**Catalogue status:** reviewed and canonical v1.0. REM-01 Parts 1–5 and both review artefacts are reconstructed and verified; the asterisk marking the legacy format is retired.
 
 ## EA-05-02 — Repository
 
@@ -189,7 +189,7 @@ Committed catalogue artefacts include Parts 1–10 and:
 
 - `editorial/EA-05-02 - Repository Requirements Catalogue v1.0.md`
 
-**Catalogue status:** consolidated v1.0 catalogue present. The earlier extraction stage remains historically classified as **Legacy – regeneration pending** because no standalone REM-02 series is present.
+**Catalogue status:** reviewed and canonical v1.0. REM-02 Parts 1–10 and both review artefacts are reconstructed and verified; the asterisk marking the legacy format is retired.
 
 ## EA-05-03 — Record
 
@@ -210,7 +210,7 @@ Committed catalogue artefacts:
 - `editorial/EA-05-04 Part 1 — Application and Permission Requirements Catalogue.md`
 - `editorial/EA-05-04 Part 2 — Application and Permission Requirements Catalogue.md`
 
-**Catalogue status:** in progress through source Section 10 and `REL-APP-058`. REM-04 Parts 1–15 and both REM-04R review artefacts are complete and verified.
+**Catalogue status:** canonical v1.0; catalogue review complete. REM-04 Parts 1–15 and both REM-04R review artefacts are complete and verified.
 
 ## EA-05-05 — Relationship
 
@@ -244,7 +244,7 @@ Committed catalogue artefacts:
 - `editorial/EA-05-05 Part 26 — Relationship Requirements Catalogue.md`
 - `editorial/EA-05-05 Part 27 — Relationship Requirements Catalogue.md`
 
-**Catalogue status:** **Parts 1–27 complete.** The canonical Relationship requirement range is `REL-REL-001` through `REL-REL-432`.
+**Catalogue status:** canonical and reviewed. Parts 1–27 are complete; the canonical Relationship requirement range is `REL-REL-001` through `REL-REL-432`.
 
 Special-status catalogue accounting is preserved:
 
@@ -260,45 +260,43 @@ No separate consolidated `EA-05-05 ... v1.0` file is presently committed; Parts 
 
 # Editorial Progress
 
+## EA-05 Model Status
+
+The complete project status below reflects the confirmed 11 December progress state. The asterisks on REM-01 and REM-02 marked their legacy creation format; both extractions and reviews have now been reconstructed and verified, so those markers are retired.
+
+| Model | REM | REM Review | EA | EA Review | Canonical |
+|---|---|---|---|---|---|
+| 01 Identity | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 02 Repository | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 03 Record | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 04 Application & Permission | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 05 Relationship | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 06 Migration & Portability | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 07 Commit & Verification | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 08 Discovery & Resolution | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 09 Schema & Interoperability | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 10 Event & Synchronisation | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 11 Ecosystem Roles | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 12 Provider Compliance | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 13 Application & Client Compliance | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 14 Conformance Testing | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 15 Governance & Evolution | ✅ | ✅ | ✅ | ✅ | ✅ |
+
 ## Design Notes
 
 **Complete as a design corpus:** Design Notes 00–15 are present.
 
-## Requirement Extraction
+## Requirements Audit
 
-- REM-01 — **Legacy – regeneration pending**; no standalone extraction files present.
-- REM-02 — **Legacy – regeneration pending**; no standalone extraction files present.
-- REM-03 — **complete and verified**; Parts 1–10 present with `REM-03-001` through `REM-03-483`.
-- REM-04 — **complete and verified**; Parts 1–15 present with `REM-04-001` through `REM-04-831`.
-- REM-05 — extraction complete; Parts 1–12 present and verified after remediation.
-- REM-06 through REM-15 — not started.
+EA-05 is complete across all 15 models. REM-01 and REM-02 have been reconstructed from their legacy drafting history and verified. All extraction, review, catalogue and canonical stages are complete. EA-06 and EA-07 remain the next planned programme phases.
 
-## Extraction Review / Verification
+## Current State
 
-- REM-03 — **complete and verified** through REM-03R-01 and REM-03R-02.
-- REM-04 — **complete and verified** through REM-04R-01 and REM-04R-02.
-- REM-05 — complete and verified through REM-05R-01 and REM-05R-02.
+The design corpus contains all 16 design notes. The requirements audit is complete across Models 01–15. The legacy asterisks formerly shown for REM-01 and REM-02 are retired following reconstruction and verification. The canonical Identity and Repository catalogues remain intact.
 
-## Requirements Catalogue
+## Next Programme Phase
 
-- EA-05-01 Identity — catalogue parts and consolidated v1.0 present; legacy extraction regeneration remains pending.
-- EA-05-02 Repository — catalogue parts and consolidated v1.0 present; legacy extraction regeneration remains pending.
-- EA-05-03 Record — **canonical v1.0**; Parts 1–45, EA-05R-03 review and consolidated catalogue present.
-- EA-05-04 Application and Permission — in progress; Parts 1–2 cover Sections 1–10 and `REL-APP-001` through `REL-APP-058`.
-- EA-05-05 Relationship — **complete through Part 27 / `REL-REL-432`**.
-- EA-05-06 through EA-05-15 — not started because corresponding REM extraction has not yet been completed.
-
-## Catalogue Status
-
-EA-05 is **in progress**, not planned and not complete.
-
-Completed catalogue work exists for Identity, Repository, Record and Relationship. Application/Permission has completed and verified extraction and catalogue generation is in progress through Section 10. Models 06–15 have not yet entered requirement extraction.
-
-## Remaining Editorial Work
-
-The next unfinished workstream in dependency/order terms is continuation of **EA-05-04 Application and Permission Requirements Catalogue generation**, beginning with source Section 11 and `REM-04-149`.
-
-The later REM-06 through REM-15 extraction programme remains outstanding. EA-06 and EA-07 remain planned downstream audits and should not begin until the requirements-audit state is sufficiently complete.
+Proceed to EA-06 — Consistency Audit, followed by EA-07 — Consolidation Blueprint, according to the editorial programme sequence.
 
 ---
 
