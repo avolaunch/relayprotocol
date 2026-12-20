@@ -83,7 +83,13 @@ EA-04 lists **Controller** as canonical and marks **Identity Controller** as an 
 
 **Disposition needed:** Determine whether the catalogue's additional category option is intended. If not, align `REL-MIG-120` with the seven source-listed categories; if it is, record the source basis and make the provider requirement consistent.
 
-## 4. Next audit work
+## 4. Repeated-title and overlap scan
+
+A scan of the 4,327 catalogue requirements found 19 groups with repeated titles. These are not automatically defects: most have different statements or operate at different layers, such as a rule and its conformance test. The one exact duplicate statement found is recorded as EA06-F03. The authority-bearing relationship pair and export-completeness pair have separate source and modal-strength issues recorded as EA06-F02 and EA06-F08.
+
+Other repeated-title groups are retained as candidate overlaps for the remaining semantic pass. Their disposition must preserve cross-model boundaries where one catalogue defines a protocol rule and another states a provider, application or test obligation.
+
+## 5. Next audit work
 
 Continue the semantic cross-model pass over these boundaries:
 
