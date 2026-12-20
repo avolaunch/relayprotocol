@@ -4,14 +4,14 @@
 
 **Editorial Programme:** EA-05 — Normative Requirements Audit  
 **Subsystem:** Repository  
-**Document Status:** Founder Review Draft — remediation revision  
+**Document Status:** Canonical v1.0  
 **Specification Type:** Normative Requirements Catalogue
 
 ---
 
 ## Abstract
 
-This document is the Repository Requirements Catalogue for the Relay Protocol. It consolidates the current Founder Review Draft requirements and the source-aligned remediation entries; it is not yet approved for canonical publication.
+This document is the canonical Repository Requirements Catalogue for the Relay Protocol. It consolidates the approved Repository subsystem requirements into a single normative specification.
 
 ## Table of Contents
 
@@ -24,8 +24,7 @@ This document is the Repository Requirements Catalogue for the Relay Protocol. I
 7. Export & Migration
 8. Forks, Caching, Indexes & Availability
 9. Repository Deletion, Provider Obligations, Application Obligations & Required Operations
-10. Repository Invariants & Compliance
-11. Encryption, Operational Safeguards & Remediation Requirements
+10. Repository Invariants, Compliance & Final Consolidation
 
 ---
 
@@ -1878,13 +1877,13 @@ Content Addressing
 
 **Level:** Architectural
 
-**Normative Keyword:** **SHOULD**
+**Normative Keyword:** **MUST**
 
 ### Statement
-Where practical, Blob identities **SHOULD** be derived from their content using deterministic, content-addressed identifiers.
+Content-addressed repository objects **MUST** use deterministic, content-derived identities that support independent integrity verification.
 
 ### Rationale
-Enables repeatable verification while retaining the source's practical qualification.
+Enables repeatable verification.
 
 ### Source
 REM-02 — RREM-0116 to RREM-0119
@@ -1905,10 +1904,10 @@ Record Classification
 **Normative Keyword:** **MUST**
 
 ### Statement
-Repositories **MUST** support the source-defined access classifications: Public, Restricted and Private. A Repository MAY also distinguish records that are Local Only.
+Repository Records **MUST** be classified according to protocol-defined record classifications.
 
 ### Rationale
-Provides stable access semantics while preserving the source's optional Local Only category.
+Provides stable semantic organisation.
 
 ### Source
 REM-02 — RREM-0120, RREM-0121
@@ -1921,20 +1920,20 @@ REM-02 — RREM-0120, RREM-0121
 ## REL-REP-070
 
 ### Title
-Classification Changes
+Classification Portability
 
 **Level:** Behavioural
 
 **Normative Keyword:** **MUST**
 
 ### Statement
-Changing a record's classification **MUST** affect future access decisions. The change does not guarantee deletion of copies previously obtained by applications or users.
+Unknown record classifications **MUST** be preserved during repository export and migration.
 
 ### Rationale
-Clarifies the source's stated effect and limitation of a classification change.
+Supports forward compatibility.
 
 ### Source
-REM-02 — RREM-0124
+REM-02 — RREM-0122, RREM-0123
 
 ### Related Invariants
 - CI-03
@@ -1944,20 +1943,20 @@ REM-02 — RREM-0124
 ## REL-REP-071
 
 ### Title
-Public Classification and Ownership
+Classification Authority
 
 **Level:** Constitutional
 
 **Normative Keyword:** **MUST NOT**
 
 ### Statement
-Making a Record Public **MUST NOT** transfer ownership of that Record to an Application, Provider or Observer.
+Record classification **MUST NOT** alter repository ownership, authority or constitutional semantics.
 
 ### Rationale
-Public access does not itself transfer ownership.
+Classification describes content but does not redefine authority.
 
 ### Source
-REM-02 — RREM-0122
+REM-02 — RREM-0124
 
 ### Related Invariants
 - CI-02
@@ -1967,23 +1966,23 @@ REM-02 — RREM-0122
 ## REL-REP-072
 
 ### Title
-Withdrawn: Classification Extensibility
+Classification Extensibility
 
-**Level:** Editorial — not a normative requirement
+**Level:** Architectural
 
-**Normative Keyword:** None
+**Normative Keyword:** **MAY**
 
 ### Statement
-The source does not establish a requirement or permission for arbitrary extension of the classification vocabulary. This historical catalogue entry is retained only to preserve identifier history.
+Protocol-compatible record classifications **MAY** be extended without altering existing protocol semantics.
 
 ### Rationale
-Prevents an unsupported claim from remaining normative.
+Supports future protocol evolution.
 
 ### Source
-REM-02 — RREM-0125 (editorial/source-accounting row)
+REM-02 — RREM-0125
 
 ### Related Invariants
-- None
+- CI-08
 
 ---
 
@@ -2118,13 +2117,13 @@ Derived Record Separation
 
 **Level:** Architectural
 
-**Normative Keyword:** **SHOULD**
+**Normative Keyword:** **MUST**
 
 ### Statement
-Derived Records **SHOULD** remain distinguishable from canonical Repository Records.
+Derived Records **MUST** remain distinguishable from canonical Repository Records.
 
 ### Rationale
-Maintains clear identification of canonical and derived representations.
+Maintains constitutional authority of canonical data.
 
 ### Source
 REM-02 — RREM-0134
@@ -2141,16 +2140,16 @@ Derived Record Traceability
 
 **Level:** Behavioural
 
-**Normative Keyword:** **MUST / SHOULD**
+**Normative Keyword:** **MUST**
 
 ### Statement
-A Derived Record **SHOULD**, where possible, identify the canonical Records from which it was derived. It **MUST** identify the producing system, the time of derivation, and whether it is canonical data or a cache/derived representation.
+Derived Records **MUST** reference their originating canonical Records and remain independently identifiable.
 
 ### Rationale
-Preserves the source's qualification for source references and its explicit provenance metadata requirements.
+Supports provenance and auditing.
 
 ### Source
-REM-02 — RREM-0135, RREM-0137
+REM-02 — RREM-0135, RREM-0137, RREM-0139
 
 ### Related Invariants
 - CI-08
@@ -2160,17 +2159,17 @@ REM-02 — RREM-0135, RREM-0137
 ## REL-REP-079
 
 ### Title
-No Silent Promotion of Derived Data
+Canonical Record Authority
 
 **Level:** Constitutional
 
 **Normative Keyword:** **MUST NOT**
 
 ### Statement
-A Repository **MUST NOT** silently treat an external inference as canonical protocol data without permission.
+Derived Records **MUST NOT** replace or redefine canonical Repository Records.
 
 ### Rationale
-Preserves the source's stated limit on promotion of derived or inferred information.
+Derived representations do not become protocol authority.
 
 ### Source
 REM-02 — RREM-0136
@@ -2183,23 +2182,23 @@ REM-02 — RREM-0136
 ## REL-REP-080
 
 ### Title
-Withdrawn: Derived Record Regeneration
+Derived Record Regeneration
 
-**Level:** Editorial — not a normative requirement
+**Level:** Behavioural
 
-**Normative Keyword:** None
+**Normative Keyword:** **MAY**
 
 ### Statement
-The source does not establish a regeneration permission as a protocol requirement. This historical catalogue entry is retained only to preserve identifier history.
+Derived Records **MAY** be regenerated provided that canonical Repository Records remain unchanged.
 
 ### Rationale
-Prevents an unsupported claim from remaining normative.
+Supports deterministic regeneration.
 
 ### Source
-REM-02 — RREM-0138 (editorial/source-accounting row)
+REM-02 — RREM-0138
 
 ### Related Invariants
-- None
+- CI-08
 
 ---
 
@@ -2229,23 +2228,24 @@ REM-02 — RREM-0140, RREM-0141
 ## REL-REP-082
 
 ### Title
-Withdrawn: External Reference Independence
+External Reference Independence
 
-**Level:** Editorial — not a normative requirement
+**Level:** Constitutional
 
-**Normative Keyword:** None
+**Normative Keyword:** **MUST NOT**
 
 ### Statement
-The source does not establish this integrity guarantee from the continued availability or failure of external resources. This historical catalogue entry is retained only to preserve identifier history.
+Repository integrity **MUST NOT** depend upon the continued availability of externally referenced resources.
 
 ### Rationale
-Prevents an unsupported claim from remaining normative.
+Repository validity is independent of external systems.
 
 ### Source
-REM-02 — RREM-0142, RREM-0144 (editorial/source-accounting rows)
+REM-02 — RREM-0142, RREM-0144
 
 ### Related Invariants
-- None
+- CI-03
+- CI-08
 
 ---
 
@@ -2256,13 +2256,13 @@ External Reference Metadata
 
 **Level:** Behavioural
 
-**Normative Keyword:** **MUST / MAY / SHOULD NOT**
+**Normative Keyword:** **MUST**
 
 ### Statement
-External references **MUST** use stable protocol identifiers where available; content hashes **MAY** be recorded where supported; optional contextual metadata MAY include the URI, recording time and relationship. During migration, a Repository **SHOULD NOT** rely solely on a temporary provider URL to retrieve an external resource.
+External references **MUST** remain explicitly identifiable, and associated metadata **MUST** be preserved during Repository export and migration. Integrity metadata **MAY** be included where supported.
 
 ### Rationale
-Distinguishes required identification from optional verification metadata and preserves the migration caution.
+Preserves portability while enabling optional verification.
 
 ### Source
 REM-02 — RREM-0143, RREM-0145, RREM-0146, RREM-0147
@@ -2855,20 +2855,20 @@ REM-02 — RREM-0195, RREM-0196
 ## REL-REP-103
 
 ### Title
-Deletion Verification and Safeguard
+Deletion Verification
 
 **Level:** Behavioural
 
-**Normative Keyword:** **MUST / SHOULD**
+**Normative Keyword:** **MUST**
 
 ### Statement
-Repository deletion events **MUST** remain independently verifiable. Relay v0.1 **SHOULD** require a verified export or explicit waiver before a managed Provider completes destructive Repository erasure.
+Repository deletion events **MUST** remain independently verifiable.
 
 ### Rationale
-Lifecycle transitions require objective verification and a source-defined safeguard before destructive erasure.
+Lifecycle transitions require objective verification.
 
 ### Source
-REM-02 — RREM-0196, RREM-0197; REM-02 Remediation Addendum — RREM-0239
+REM-02 — RREM-0197
 
 ### Related Invariants
 - CI-08
@@ -3313,533 +3313,11 @@ REM-02 — RREM-0223, RREM-0224
 
 ---
 
-# Part 11 — Encryption, Operational Safeguards & Remediation Requirements
-
-**Editorial Programme:** EA-05 — Normative Requirements Audit  
-**Subsystem:** Repository  
-**Status:** Founder Review Draft; remediation entries pending review
-
-This part adds requirements recovered from the Repository Model and omitted from the historical extraction. It preserves the original REL-REP-001–119 identifiers and keeps the source's normative strength. The provisional decisions, open questions, source definitions and explanatory rows in the REM-02 addendum are not promoted to normative catalogue entries.
-
-## Requirements
-
----
-
-## REL-REP-120
-
-### Title
-Public Record Encryption
-
-**Level:** Behavioural
-
-**Normative Keyword:** **MAY**
-
-### Statement
-Public Records MAY be stored without encryption at rest, subject to the Provider's security practices.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0233
-
-### Related Invariants
-- CI-03
-
----
-
-## REL-REP-121
-
-### Title
-Encryption Support for Restricted and Private Records
-
-**Level:** Behavioural
-
-**Normative Keyword:** **SHOULD**
-
-### Statement
-Repositories SHOULD support encryption for Restricted and Private Records.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0234
-
-### Related Invariants
-- CI-02
-
----
-
-## REL-REP-122
-
-### Title
-Distinct Encryption Models
-
-**Level:** Architectural
-
-**Normative Keyword:** **MUST**
-
-### Statement
-The protocol MUST distinguish provider-controlled encryption, encryption controlled through identity-associated keys, and end-to-end encryption where the Provider cannot read content.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0235
-
-### Related Invariants
-- CI-02
-
----
-
-## REL-REP-123
-
-### Title
-Decryptable Export and Migration
-
-**Level:** Behavioural
-
-**Normative Keyword:** **MUST**
-
-### Statement
-Exports and migrations MUST preserve the ability to decrypt Records for which the user is authorised.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0237
-
-### Related Invariants
-- CI-03
-
----
-
-## REL-REP-124
-
-### Title
-Migration Key Independence
-
-**Level:** Behavioural
-
-**Normative Keyword:** **MUST NOT**
-
-### Statement
-A Provider migration MUST NOT leave the user with encrypted data whose only decryption key belongs to the former Provider.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0238
-
-### Related Invariants
-- CI-02
-- CI-03
-
----
-
-## REL-REP-125
-
-### Title
-Repository Conformance Scenario
-
-**Level:** Compliance
-
-**Normative Keyword:** **SHOULD**
-
-### Statement
-A basic Repository implementation SHOULD pass the source scenario covering creation through Application X, reading and updating through Application Y, revocation, migration, and continued access without losing identity, history or application continuity. Scenario values and examples are illustrative.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0240
-
-### Related Invariants
-- CI-03
-- CI-05
-- CI-08
-
----
-
-## REL-REP-126
-
-### Title
-Fork Detection
-
-**Level:** Behavioural
-
-**Normative Keyword:** **MUST**
-
-### Statement
-Relay MUST detect conflicting Commit histories rather than silently merge them.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0278
-
-### Related Invariants
-- CI-08
-
----
-
-## REL-REP-127
-
-### Title
-Fork Resolution
-
-**Level:** Behavioural
-
-**Normative Keyword:** **SHOULD**
-
-### Statement
-Relay v0.1 SHOULD use an explicit resolution operation authorised by the identity Controller to resolve conflicting Repository histories.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0280
-
-### Related Invariants
-- CI-02
-- CI-08
-
----
-
-## REL-REP-128
-
-### Title
-Provider Status Reporting
-
-**Level:** Behavioural
-
-**Normative Keyword:** **MUST**
-
-### Statement
-Providers MUST report Repository status accurately.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0271
-
-### Related Invariants
-- CI-03
-
----
-
-## REL-REP-129
-
-### Title
-Availability and Repository Status
-
-**Level:** Behavioural
-
-**Normative Keyword:** **SHOULD**
-
-### Statement
-A Relay Provider SHOULD expose service availability and Repository status. The source's status names are examples, not a closed vocabulary.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0281
-
-### Related Invariants
-- CI-03
-
----
-
-## REL-REP-130
-
-### Title
-Application Handling of Repository States
-
-**Level:** Behavioural
-
-**Normative Keyword:** **SHOULD**
-
-### Statement
-Applications SHOULD distinguish unresolved Identity, unavailable Repository, deleted Record, suspended Provider and blocked Identity.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0282
-
-### Related Invariants
-- CI-03
-
----
-
-## REL-REP-131
-
-### Title
-Minimum Application Permissions
-
-**Level:** Behavioural
-
-**Normative Keyword:** **MUST**
-
-### Statement
-Applications MUST request only the permissions they require.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0266
-
-### Related Invariants
-- CI-02
-
----
-
-## REL-REP-132
-
-### Title
-Application Provenance
-
-**Level:** Behavioural
-
-**Normative Keyword:** **MUST**
-
-### Statement
-Applications MUST identify themselves when creating Records.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0267
-
-### Related Invariants
-- CI-02
-
----
-
-## REL-REP-133
-
-### Title
-Permission Revocation Handling
-
-**Level:** Behavioural
-
-**Normative Keyword:** **MUST**
-
-### Statement
-Applications MUST handle permission revocation.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0268
-
-### Related Invariants
-- CI-02
-
----
-
-## REL-REP-134
-
-### Title
-Unknown Record Protection
-
-**Level:** Behavioural
-
-**Normative Keyword:** **MUST NOT**
-
-### Statement
-Applications MUST NOT change unknown Records.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0269
-
-### Related Invariants
-- CI-08
-
----
-
-## REL-REP-135
-
-### Title
-Valid Repository Interfaces
-
-**Level:** Behavioural
-
-**Normative Keyword:** **MUST**
-
-### Statement
-Applications MUST submit operations through valid Repository interfaces.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0270
-
-### Related Invariants
-- CI-08
-
----
-
-## REL-REP-136
-
-### Title
-Deleted Blob Availability
-
-**Level:** Constitutional
-
-**Normative Keyword:** **MUST NOT**
-
-### Statement
-A deleted Blob MUST NOT be considered available merely because its hash remains in Repository History.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0272
-
-### Related Invariants
-- CI-08
-
----
-
-## REL-REP-137
-
-### Title
-Migration Activation
-
-**Level:** Behavioural
-
-**Normative Keyword:** **MUST**
-
-### Statement
-The new Provider becomes authoritative only after Repository verification, final synchronisation, Identity Document update and confirmation of readiness.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0273
-
-### Related Invariants
-- CI-03
-- CI-08
-
----
-
-## REL-REP-138
-
-### Title
-Export Completeness Declaration
-
-**Level:** Behavioural
-
-**Normative Keyword:** **MUST**
-
-### Statement
-An export MUST declare whether it is complete, partial, public-only, metadata-only, date-limited or collection-limited.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0274
-
-### Related Invariants
-- CI-03
-
----
-
-## REL-REP-139
-
-### Title
-No False Complete Export
-
-**Level:** Behavioural
-
-**Normative Keyword:** **MUST NOT**
-
-### Statement
-A Provider MUST NOT label an incomplete archive as a complete Relay export.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0275
-
-### Related Invariants
-- CI-03
-
----
-
-## REL-REP-140
-
-### Title
-Final Migration Synchronisation
-
-**Level:** Behavioural
-
-**Normative Keyword:** **MUST**
-
-### Statement
-If a Repository remains active during transfer, Providers MUST synchronise Commits created after the initial export.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0276
-
-### Related Invariants
-- CI-08
-
----
-
-## REL-REP-141
-
-### Title
-Former Provider Authority
-
-**Level:** Behavioural
-
-**Normative Keyword:** **MUST NOT**
-
-### Statement
-After migration, the former Provider MUST NOT accept new authoritative Commits unless migration is reversed or a defined multi-provider model is used.
-
-### Rationale
-This requirement records a source requirement omitted from or under-specified in the historical EA-05-02 catalogue.
-
-### Source
-REM-02 Remediation Addendum — RREM-0277
-
-### Related Invariants
-- CI-03
-- CI-08
-
 # 4. Final Consolidation
 
 This document completes the Repository Requirements Catalogue.
 
-Together, Parts 1–11 record the current Repository requirements and remediation entries for Founder Review. They cover:
+Together, Parts 1–10 define the complete normative Repository specification for the Relay Protocol, covering:
 
 - Repository foundations
 - Records and addressing
@@ -3858,10 +3336,10 @@ Future revisions SHALL amend this catalogue through the Relay editorial programm
 
 # Editorial Review Notes
 
-This part concludes the current Repository catalogue draft. The added remediation entries restore omitted source requirements while retaining explicit Founder Review status. A final subsystem review and founder approval remain outstanding.
+This part concludes the Repository subsystem by separating immutable constitutional principles from implementation-specific behaviour and formalising the criteria for Repository conformance. With this document, the Repository Requirements Catalogue is complete and ready for subsystem-level editorial review (EA-05R-03) and assembly into the canonical **EA-05-02 — Repository Requirements Catalogue v1.0**.
 
 ---
 
 # Publication Note
 
-This draft is assembled from the Repository Requirements Catalogue parts and remediation entries. Future amendments should preserve traceability to the source model and record any changes to normative strength.
+This canonical document is assembled from the reviewed Repository Requirements Catalogue parts. Future amendments should be made to the source part documents and reassembled through the Relay editorial process to preserve traceability and editorial integrity.
