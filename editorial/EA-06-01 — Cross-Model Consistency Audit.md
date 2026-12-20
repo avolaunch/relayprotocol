@@ -53,7 +53,7 @@ Section 24 describes cases where relationships grant authority and says such rel
 
 ### EA06-F04 — Canonical Commit terminology is not applied consistently
 
-EA-04 lists **Commit** as the canonical term and says to avoid **Relay Commit**, except potentially on first introduction. The EA-05-07 consolidated catalogue contains 46 occurrences of “Relay Commit,” including requirement statements and section text.
+EA-04 lists **Commit** as the canonical term and says to avoid **Relay Commit**, except potentially on first introduction. The EA-05-07 consolidated catalogue contains 46 occurrences of “Relay Commit,” including 37 requirement entries.
 
 **Disposition needed:** Check each use against the EA-04 rule. Preserve a longer form only where a specific distinction is needed and document that exception; otherwise use the canonical term.
 
@@ -70,6 +70,12 @@ This may reflect different meanings of “canonical”: an assembled canonical a
 The editorial directory contains standalone catalogue review files for EA-05-03 through EA-05-15, but none named EA-05R-01 or EA-05R-02. The project status table records both EA review stages as complete.
 
 **Disposition needed:** Confirm whether the review evidence is embedded in the catalogue parts or retained in another authoritative record. If so, link it from the index; if not, archive the completed review record without reopening the canonical catalogues.
+
+### EA06-F07 — Controller terminology differs from the canonical terminology map
+
+EA-04 lists **Controller** as canonical and marks **Identity Controller** as an avoid/retire form when treated as a separate defined term. The Ecosystem Roles Model defines an **Identity Controller** role in Section 5, and EA-05-11 contains ten requirements using the term.
+
+**Disposition needed:** Decide whether the Ecosystem Roles Model is intentionally defining a distinct role, or whether it should use the EA-04 canonical term **Controller**. Align the model, catalogue and terminology map according to that decision.
 
 ## 4. Next audit work
 
