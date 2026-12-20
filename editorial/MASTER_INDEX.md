@@ -57,7 +57,7 @@ The design corpus remains the authoritative source for requirement extraction.
 | EA-03 | Protocol Invariants | Complete |
 | EA-04 | Canonical Terminology Map | Complete |
 | EA-05 | Requirements Audit | Complete |
-| EA-06 | Consistency Audit | Planned |
+| EA-06 | Consistency Audit | In progress — `EA-06-01` started |
 | EA-07 | Consolidation Blueprint | Planned |
 
 ### Completed foundational editorial audits
@@ -288,17 +288,17 @@ The complete project status below reflects the confirmed 11 December progress st
 
 ## Requirements Audit
 
-EA-05 is complete across all 15 models. REM-01 and REM-02 have been reconstructed from their legacy drafting history and verified. All extraction, review, catalogue and canonical stages are complete. EA-06 and EA-07 remain the next planned programme phases.
+EA-05 is complete across all 15 models. REM-01 and REM-02 have been reconstructed from their legacy drafting history and verified. All extraction, review, catalogue and canonical stages are complete. EA-06 is in progress; EA-07 remains the next planned phase.
 
 ## Current State
 
-The design corpus contains all 16 design notes. EA-05 is complete across Models 01–15, with extraction, review, catalogue, catalogue review and canonicalisation complete for every model. The legacy asterisks formerly used for REM-01 and REM-02 are retired following reconstruction and verification. EA-06 and EA-07 remain planned downstream phases.
+The design corpus contains all 16 design notes. EA-05 is complete across Models 01–15, with extraction, review, catalogue, catalogue review and canonicalisation complete for every model. The legacy asterisks formerly used for REM-01 and REM-02 are retired following reconstruction and verification. EA-06 is in progress; EA-07 remains planned downstream.
 
 ---
 
 # Recommended Next Step
 
-Proceed to **EA-06 — Consistency Audit**, followed by **EA-07 — Consolidation Blueprint**, according to the editorial programme sequence.
+Complete the findings and dispositions in `editorial/EA-06-01 — Cross-Model Consistency Audit.md`, then proceed to **EA-07 — Consolidation Blueprint**.
 
 ---
 
