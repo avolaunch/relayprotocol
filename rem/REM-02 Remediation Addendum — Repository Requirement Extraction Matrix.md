@@ -128,17 +128,17 @@ The source’s operation list is retained as a single minimum capability set in 
 | Unknown valid Collections survive export and migration | `RREM-0055`, `RREM-0056`, `RREM-0162` |
 | Update does not erase prior-version evidence | `RREM-0063`–`RREM-0068`, `RREM-0071`–`RREM-0080` |
 | Deleted Blob is not available merely because its hash remains in history | `RREM-0272` |
-| Cache or index does not become canonical Repository | `RREM-0019`, `RREM-0178)–`RREM-0185` |
+| Cache or index does not become canonical Repository | `RREM-0019`, `RREM-0178`–`RREM-0185` |
 | Migration is not complete until receiving Repository is verified and discoverable | `RREM-0154`, `RREM-0167`, `RREM-0273`, `RREM-0276` |
 | Conflicting Repository Heads are not both presented as canonical | `RREM-0171`–`RREM-0176`, `RREM-0278`–`RREM-0280` |
-| Provider-specific internal identifiers do not replace protocol identifiers | `RREM-0030`, `RREM-0041)–`RREM-0047`, `RREM-0057)–`RREM-0060` |
+| Provider-specific internal identifiers do not replace protocol identifiers | `RREM-0030`, `RREM-0041`–`RREM-0047`, `RREM-0057`–`RREM-0060` |
 
 ## 2.5 Section 37 — Core principle and hand-off
 
-The closing principle is explanatory source accounting, not an additional operational requirement. The hand-off to the Relay Record Model is outside the Repository extraction. `RREM-0230)–`RREM-0232` remain editorial and do not enter EA-05-02's normative requirement count.
+The closing principle is explanatory source accounting, not an additional operational requirement. The hand-off to the Relay Record Model is outside the Repository extraction. `RREM-0230`–`RREM-0232` remain editorial and do not enter EA-05-02's normative requirement count.
 
 ---
 
 # 3. Addendum numbering and status
 
-The historical sequence remains intact through `RREM-0232`; new rows continue at `RREM-0233) and end at `RREM-0282). Entries classified Editorial, Source Accounting, Source Definition, Open Question or Provisional remain outside the normative Repository catalogue unless a later editorial decision explicitly changes their status.
+The historical sequence remains intact through `RREM-0232`; new rows continue at `RREM-0233` and end at `RREM-0282`. Entries classified Editorial, Source Accounting, Source Definition, Open Question or Provisional remain outside the normative Repository catalogue unless a later editorial decision explicitly changes their status.
