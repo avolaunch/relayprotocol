@@ -20,9 +20,9 @@ Normative, editorial, open-question, source-definition and provisional rows reta
 
 ## Catalogue and index status
 
-The existing canonical EA-05-02 catalogue was left unchanged. This pass reconstructs and verifies the legacy REM material; it does not reopen or downgrade the completed EA catalogue. The Master Index was also left unchanged.
+The existing canonical EA-05-02 catalogue was left unchanged. This pass reconstructs and verifies the legacy REM material; it does not reopen or downgrade the completed EA catalogue. The Master Index was subsequently reconciled to the confirmed 11 December status and now shows all 15 models complete, with the REM-01 and REM-02 legacy markers retired.
 
 ## Review disposition
 
 **Disposition:** REM-02 historical reconstruction and documented remediation verified for this pass.  
-**Next editorial action:** Update the Master Index to reflect the current progress table when index reconciliation is the approved step. Continue other model work from the user's 11 December progress state, not from the stale index entries for REM-01 and REM-02.
+**Next editorial action:** Proceed to EA-06 — Consistency Audit. The Master Index no longer carries the stale REM-01/REM-02 status or incomplete status entries for Models 03–15.
