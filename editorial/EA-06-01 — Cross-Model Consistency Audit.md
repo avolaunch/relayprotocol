@@ -77,6 +77,12 @@ EA-04 lists **Controller** as canonical and marks **Identity Controller** as an 
 
 **Disposition needed:** Decide whether the Ecosystem Roles Model is intentionally defining a distinct role, or whether it should use the EA-04 canonical term **Controller**. Align the model, catalogue and terminology map according to that decision.
 
+### EA06-F08 — Export completeness classifications differ across catalogues
+
+`REL-MIG-120` permits a completeness label using “another protocol-defined classification” beyond the seven listed categories. `REL-PRV-067` provides the same seven categories as a closed list. The corresponding source text in Migration Section 18 and Provider Compliance Section 26 lists the same seven categories and does not state the additional open-ended option.
+
+**Disposition needed:** Determine whether the catalogue's additional category option is intended. If not, align `REL-MIG-120` with the seven source-listed categories; if it is, record the source basis and make the provider requirement consistent.
+
 ## 4. Next audit work
 
 Continue the semantic cross-model pass over these boundaries:
