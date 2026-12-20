@@ -2,7 +2,7 @@
 
 **Editorial Programme:** EA-05 — Normative Requirements Audit  
 **Subsystem:** Repository  
-**Status:** Interim verification; Founder Review remains open  
+**Status:** Verification complete for the documented remediation scope; Founder Review remains open  
 **Authoritative source:** `design-notes/02-repository-model.md`  
 **Scope:** REM-02 Parts 1–10, remediation addendum, and affected EA-05-02 entries
 
@@ -22,11 +22,11 @@ The archive has been retained as historical material. Corrections are documented
 
 ## Remaining work
 
-EA-05-02 still needs a complete reconciliation against the 50 addendum rows. In particular, normative catalogue entries must be added or mapped for encryption, provider and application obligations, export completeness, migration activation and synchronisation, fork detection and resolution, availability, and the added invariant. Editorial questions and provisional decisions must remain clearly separate from normative catalogue requirements.
+EA-05-02 now maps the source-backed normative rows from the addendum. Twenty-two new entries, REL-REP-120–141, cover encryption, the compliance scenario, fork detection and resolution, availability, application duties, the deleted-Blob invariant, export completeness and migration operations. RREM-0239 maps to the existing deletion-verification entry. Editorial questions, the fork definition and provisional decisions remain outside the normative catalogue.
 
 The catalogue remains a Founder Review Draft. This verification does not constitute Founder approval or declare EA-05-02 complete. The master index should be reconciled only after the catalogue mapping is complete.
 
 ## Review disposition
 
-**Disposition:** Remediation is source-aligned in the identified matrix areas; catalogue reconciliation remains open.  
-**Next action:** Complete EA-05-02 mapping for `RREM-0233`–`RREM-0282`, then perform a final cross-document identifier and traceability check.
+**Disposition:** Matrix remediation and catalogue mapping are complete for the documented source-alignment findings. The catalogue contains continuous REL-REP-001–141 numbering, and each normative addendum row is mapped or explicitly excluded as editorial.  
+**Next action:** Review the remediation as Founder, then perform master-index reconciliation as a separately approved editorial step.
